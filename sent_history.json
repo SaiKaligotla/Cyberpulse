@@ -1,10 +1,4 @@
 [
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-  "The Hacker News:https://thehackernews.com/2026/11/the-path-to-ai-autonomy-in-soc.html",
-  "Security Affairs:https://securityaffairs.com/203900/data-breach/eu-academy-users-names-and-emails-exposed-in-eu-commission-hack.html",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/11/24/cloudera-digital-sovereignty/",
-  "SecurityWeek:https://www.securityweek.com/an-unclassified-cia-system-was-breached-in-a-cyberattack-ap-source-says/",
-  "Dark Reading:https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
   "Help Net Security:https://www.helpnetsecurity.com/2026/11/24/gta-vi-hacker-sentenced-seven-years-released-on-licence/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/11/24/shinyhunters-inception-leak-site-okta/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/11/24/globetopper-breach-gift-cards/",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/11/okta-links-shinyhunters-associated.html",
   "The Register Security:https://www.theregister.com/security/2026/11/24/we-are-not-shinyhunters-says-criminal-hacking-crew-that-looks-and-acts-just-like-shinyhunters/5311978",
   "The Register Security:https://www.theregister.com/security/2026/11/24/crowdstrike-splashes-44b-on-zscaler-customers-brace-for-the-bill/5311877",
-  "The Register Security:https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834"
+  "The Register Security:https://www.theregister.com/cyber-crime/2026/11/24/european-commission-confirms-personal-data-stolen-in-ai-assisted-cyberattack/5311834",
+  "The420 Cyber News India:https://the420.in/fraudsters-create-fake-government-body-to-siphon-rs-2-60-crore-in-income-tax-refunds-using-155-pan-cards/",
+  "The420 Cyber News India:https://the420.in/cert-in-digit-sql-injection-vulnerability/",
+  "The420 Cyber News India:https://the420.in/nepal-based-handler-prist-under-ed-scanner-in-rs-7-crore-digital-arrest-fraud-case/",
+  "The420 Cyber News India:https://the420.in/delhi-chatgpt-fake-ias-officer-scam/",
+  "SecurityWeek:https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/"
 ]
