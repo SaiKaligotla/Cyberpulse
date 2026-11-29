@@ -1,7 +1,4 @@
 [
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33538",
-  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/second-norwegian-energy-company-breached",
-  "The Register Security:https://www.theregister.com/security/2026/11/19/chase-visa-mastercard-confirm-third-party-cyberattacks-that-may-have-exposed-customers-info/5311175",
   "The Register Security:https://www.theregister.com/security/2026/11/19/cyberattack-on-service-provider-exposes-payee-data-at-40-irish-credit-unions/5310979",
   "Cloudflare Security:https://blog.cloudflare.com/internet-traffic-2026-us-election/",
   "The Hacker News:https://thehackernews.com/2026/11/n-able-confirms-hackers-accessed-cloud.html",
@@ -498,5 +495,8 @@
   "The420 Cyber News India:https://the420.in/cii-india-electronics-manufacturing-technology-ownership/",
   "The420 Cyber News India:https://the420.in/delhi-cambodia-cyber-fraud-mule-accounts/",
   "The420 Cyber News India:https://the420.in/sanchar-saathi-helps-recover-over-14-lakh-lost-phones-prevents-rs-5000-crore-cyber-fraud-losses-pm-modi/",
-  "The420 Cyber News India:https://the420.in/gujarat-interstate-cyber-fraud-racket-arrests/"
+  "The420 Cyber News India:https://the420.in/gujarat-interstate-cyber-fraud-racket-arrests/",
+  "Dark Reading:https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+  "Dark Reading:https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem"
 ]
