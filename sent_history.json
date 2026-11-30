@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/11/26/incogni-online-privacy-concerns-report/",
-  "The Hacker News:https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-  "The420 Cyber News India:https://the420.in/fake-rto-challan-apk-cyber-fraud/",
-  "The420 Cyber News India:https://the420.in/pune-ai-trading-investment-fraud/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/11/26/google-ai-agent-security-requirements/",
   "The420 Cyber News India:https://the420.in/china-nvidia-ai-chip-export-restrictions/",
   "The420 Cyber News India:https://the420.in/ed-examines-alleged-collusion-between-officials-and-firms-in-rs-100-crore-pungrain-case/",
   "Security Affairs:https://securityaffairs.com/204014/hacking/u-s-cisa-adds-hpe-juniper-session-smart-conductor-and-session-smart-router-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/meta-agrees-to-easier-facebook-instagram-reporting-rules-after-eu-pressure/",
   "The Register Security:https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478",
   "The Register Security:https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391",
-  "SecurityWeek:https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/"
+  "SecurityWeek:https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+  "The Register Security:https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
+  "SecurityWeek:https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
+  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
+  "Dark Reading:https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
+  "The Register Security:https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264"
 ]
