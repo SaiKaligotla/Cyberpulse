@@ -1,10 +1,4 @@
 [
-  "The Register Security:https://www.theregister.com/devops/2026/11/20/php-86-things-are-gonna-get-a-lot-more-strict-around-here/5311486",
-  "Dark Reading:https://www.darkreading.com/cyber-risk/what-we-missed-nvidia-ceo-scandal-rocks-ai-industry",
-  "The420 Cyber News India:https://the420.in/south-korea-seeks-to-reclaim-overseas-crypto-investment-by-lifting-2017-ico-ban/",
-  "The420 Cyber News India:https://the420.in/legal-setback-for-trump-administration-as-court-halts-fcc-action-targeting-disney-owned-abc/",
-  "The420 Cyber News India:https://the420.in/taking-a-lesson-from-russia-rbi-steps-up-gold-repatriation-84-of-gold-reserves-now-held-in-india/",
-  "The420 Cyber News India:https://the420.in/palo-alto-networks-faces-new-york-lawsuit-over-alleged-accounting-irregularities/",
   "The420 Cyber News India:https://the420.in/allegations-of-favoritism-toward-female-executives-and-pressure-on-employees-standard-chartered-investigates-senior-banking-executive/",
   "The420 Cyber News India:https://the420.in/x-wins-default-ruling-in-uk-court-over-alleged-2-51-crore-rupee-fake-engagement-scheme/",
   "The420 Cyber News India:https://the420.in/europol-crypto-illegal-streaming-crackdown/",
@@ -498,5 +492,11 @@
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
   "The Hacker News:https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
   "Security Affairs:https://securityaffairs.com/204320/malware/godfather-tech-one-android-toolkit-182-banks-on-the-menu.html",
-  "PortSwigger Web Security Research:https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me"
+  "PortSwigger Web Security Research:https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
+  "SecurityWeek:https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/",
+  "The Hacker News:https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/",
+  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/the-great-escape-tradecraft-insights-from-an-agentic-swarm/",
+  "The Hacker News:https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
 ]
