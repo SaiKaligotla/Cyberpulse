@@ -1,10 +1,4 @@
 [
-  "The Register Security:https://www.theregister.com/virtualization/2026/11/23/google-claims-last-weeks-critical-vmware-bug-was-under-attack-in-september/5311547",
-  "Dark Reading:https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges",
-  "The Register Security:https://www.theregister.com/public-sector/2026/11/26/uk-privacy-watchdog-faces-probe-into-its-workplace-culture/5312380",
-  "The Register Security:https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360",
-  "SecurityWeek:https://www.securityweek.com/fifa-says-it-has-been-victim-of-a-cyberattack-accessing-personal-and-business-information/",
-  "The Hacker News:https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html",
   "The Register Security:https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433",
   "Dark Reading:https://www.darkreading.com/endpoint-security/microsoft-offense-defense-ai-security-tools",
   "The Register Security:https://www.theregister.com/security/2026/11/26/wyoming-uranium-operation-shuts-down-after-cyberattack/5312323",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/supreme-court-retail-acid-sale-ban/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/",
   "Dark Reading:https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
-  "GBHackers InfoSec:https://gbhackers.com/iran-linked-cyberattack-2/"
+  "GBHackers InfoSec:https://gbhackers.com/iran-linked-cyberattack-2/",
+  "GBHackers InfoSec:https://gbhackers.com/canada-detects-suspected-ai-powered-cyberattacks/",
+  "The420 Cyber News India:https://the420.in/madras-high-court-grants-lakshmi-venu-leave-to-sue-brother-sudarshan-venu/",
+  "The Hacker News:https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+  "The Hacker News:https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33562",
+  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/"
 ]
