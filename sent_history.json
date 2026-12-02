@@ -1,10 +1,4 @@
 [
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-  "Hackaday Security Hacks:https://hackaday.com/2026/11/27/this-week-in-security-federal-breaches-leaky-ai-routers-phpaftershell-bluetooth-trailer-brakes/",
-  "Dark Reading:https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
-  "The420 Cyber News India:https://the420.in/trai-expands-1601-number-series-to-fight-fake-delivery-and-customer-care-calls/",
-  "The420 Cyber News India:https://the420.in/taiwans-economy-set-for-fastest-growth-in-48-years-as-ai-demand-surges/",
-  "The420 Cyber News India:https://the420.in/uk-pensions-department-hit-by-serious-cyber-incident-online-services-shut-down/",
   "The420 Cyber News India:https://the420.in/rbi-cuts-customer-response-time-to-seven-days-under-new-cyber-fraud-rules/",
   "The420 Cyber News India:https://the420.in/trai-tightens-telecom-rules-sets-new-deadlines-for-dominant-operators/",
   "The420 Cyber News India:https://the420.in/government-launches-national-cybersecurity-quiz-for-school-students-with-%e2%82%b93-lakh-prize/",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/uk-ai-government-cybersecurity-flaws/",
   "The420 Cyber News India:https://the420.in/supreme-court-suicide-website-ban-plea/",
   "The420 Cyber News India:https://the420.in/rohtak-interstate-apk-cyber-fraud-gang/",
-  "The Hacker News:https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html"
+  "The Hacker News:https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
+  "Dark Reading:https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33566",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33564",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/01/github-ai-code-review-agents/",
+  "The Hacker News:https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html"
 ]
