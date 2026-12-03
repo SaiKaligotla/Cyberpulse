@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
-  "The Hacker News:https://thehackernews.com/2026/11/ex-openai-employee-accused-of-bugging.html",
-  "GBHackers InfoSec:https://gbhackers.com/ai-coding-agents/",
-  "GBHackers InfoSec:https://gbhackers.com/critical-rabbitmq-vulnerability/",
-  "GBHackers InfoSec:https://gbhackers.com/critical-rubygems-registry-vulnerability/",
-  "GBHackers InfoSec:https://gbhackers.com/cert-in-warns-of-unauthenticated-sql-injection-vulnerability/",
   "The420 Cyber News India:https://the420.in/legal-battle-between-openai-and-ani-tests-boundaries-of-indian-copyright-act/",
   "GBHackers InfoSec:https://gbhackers.com/hackers-exploit-critical-wp-rocket-vulnerability/",
   "The420 Cyber News India:https://the420.in/queensland-to-draft-new-data-centre-rules-after-600-objections-against-anthropic-facility/",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
   "Cisco Talos Threat Intel:https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33556",
-  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398"
+  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
+  "The Hacker News:https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+  "The Hacker News:https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+  "The Hacker News:https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238"
 ]
