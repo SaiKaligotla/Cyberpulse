@@ -1,10 +1,4 @@
 [
-  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33556",
-  "The420 Cyber News India:https://the420.in/security-forces-unearth-gold-worth-rs-4-80-crore-rs-24-22-lakh-cash-from-maoist-hideout-in-bijapur/",
-  "The420 Cyber News India:https://the420.in/apple-revokes-trust-in-emudhra-certificates-threatening-logins-at-59-us-universities/",
-  "The420 Cyber News India:https://the420.in/cyberattack-on-new-balance-japan-may-have-exposed-up-to-3-74-million-customer-records/",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33558",
   "The420 Cyber News India:https://the420.in/philippines-ransomware-attacks-ai-cybercrime/",
   "The420 Cyber News India:https://the420.in/mumbai-app-cloning-otp-fraud/",
   "The420 Cyber News India:https://the420.in/rajkot-sim-deactivation-bank-fraud/",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
   "The420 Cyber News India:https://the420.in/sc-takes-strict-action-over-objectionable-social-media-remarks-against-judiciary/",
   "The420 Cyber News India:https://the420.in/it-outage-at-european-commission-sparks-cyberattack-fears-among-employees/",
-  "The420 Cyber News India:https://the420.in/windows-11-updates-cause-startup-failures-on-systems-with-outdated-drivers/"
+  "The420 Cyber News India:https://the420.in/windows-11-updates-cause-startup-failures-on-systems-with-outdated-drivers/",
+  "GBHackers InfoSec:https://gbhackers.com/microsoft-ad-rms-attack/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
+  "The420 Cyber News India:https://the420.in/meta-faces-potential-rs-50000-crore-fine-in-europe-over-scam-ads/",
+  "The420 Cyber News India:https://the420.in/oracle-shares-first-%e2%82%b963000-crore-pentagon-deal-next-trumps-cyber-chief-pick-faces-conflict-of-interest-questions/",
+  "GBHackers InfoSec:https://gbhackers.com/wireshark-5-0-0-released/",
+  "GBHackers InfoSec:https://gbhackers.com/multiple-axios-vulnerabilities/"
 ]
