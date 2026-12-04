@@ -1,10 +1,4 @@
 [
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/",
-  "Dark Reading:https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
-  "GBHackers InfoSec:https://gbhackers.com/iran-linked-cyberattack-2/",
-  "GBHackers InfoSec:https://gbhackers.com/canada-detects-suspected-ai-powered-cyberattacks/",
-  "The420 Cyber News India:https://the420.in/madras-high-court-grants-lakshmi-venu-leave-to-sue-brother-sudarshan-venu/",
-  "The Hacker News:https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
   "The Hacker News:https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33562",
   "Cisco Talos Threat Intel:https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
@@ -498,5 +492,11 @@
   "PortSwigger Web Security Research:https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
   "Dark Reading:https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
   "The Register Security:https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
-  "GBHackers InfoSec:https://gbhackers.com/doordash-confirms-data-breach-2/"
+  "GBHackers InfoSec:https://gbhackers.com/doordash-confirms-data-breach-2/",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+  "The Hacker News:https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+  "Dark Reading:https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+  "GBHackers InfoSec:https://gbhackers.com/google-chrome-to-display-warnings-older-https-certificates/",
+  "The Hacker News:https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor"
 ]
