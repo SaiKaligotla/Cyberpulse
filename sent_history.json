@@ -1,10 +1,4 @@
 [
-  "The Register Security:https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391",
-  "SecurityWeek:https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-  "The Register Security:https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498",
-  "SecurityWeek:https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/",
-  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/oh-is-it-thanksgiving-i-hadnt-noticed/",
   "Dark Reading:https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
   "The Register Security:https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264",
   "The420 Cyber News India:https://the420.in/trump-administration-warns-us-firms-in-china-of-rising-risk-of-asset-seizure-and-legal-action/",
@@ -498,5 +492,11 @@
   "GBHackers InfoSec:https://gbhackers.com/multiple-openvpn-vulnerabilities/",
   "GBHackers InfoSec:https://gbhackers.com/fake-unoplay-game/",
   "GBHackers InfoSec:https://gbhackers.com/ai-server-attacks/",
-  "The Hacker News:https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+  "The Hacker News:https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+  "GBHackers InfoSec:https://gbhackers.com/best-free-antivirus-software/",
+  "GBHackers InfoSec:https://gbhackers.com/best-open-source-antivirus-software/",
+  "SecurityWeek:https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
+  "The420 Cyber News India:https://the420.in/cctv-monitoring-exposes-mass-cheating-six-colleges-debarred-in-etah-hathras-and-aligarh/",
+  "The420 Cyber News India:https://the420.in/tax-evasion-via-fake-donations-exposed-in-ghaziabad-rs-1-5-crore-recovered-so-far/",
+  "The420 Cyber News India:https://the420.in/gorakhpur-showroom-cheated-of-rs-9-66-lakh-with-counterfeit-gold-credit-note/"
 ]
