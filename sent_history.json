@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33562",
-  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
-  "The420 Cyber News India:https://the420.in/ed-officer-bribery-hawala-case-cbi-conviction/",
-  "The420 Cyber News India:https://the420.in/india-records-%e2%82%b931-13-lakh-crore-in-upi-payments-during-november-up-18-percent-year-on-year/",
-  "The420 Cyber News India:https://the420.in/malaysia-seeks-u-s-list-of-nvidia-chip-importers-to-curb-illegal-shipments-to-china/",
   "SecurityWeek:https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
   "SecurityWeek:https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
   "The420 Cyber News India:https://the420.in/jharkhand-high-court-orders-contempt-notice-against-chief-secretary-over-removal-of-state-lawyers/",
@@ -498,5 +492,11 @@
   "Dark Reading:https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
   "GBHackers InfoSec:https://gbhackers.com/google-chrome-to-display-warnings-older-https-certificates/",
   "The Hacker News:https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor"
+  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+  "The Register Security:https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+  "Security Affairs:https://securityaffairs.com/204669/hacking/u-s-cisa-adds-acronis-backup-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
+  "The Hacker News:https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+  "Dark Reading:https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
+  "The Register Security:https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595"
 ]
