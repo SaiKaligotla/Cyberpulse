@@ -1,10 +1,4 @@
 [
-  "SecurityWeek:https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/",
-  "SecurityWeek:https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
-  "The420 Cyber News India:https://the420.in/jharkhand-high-court-orders-contempt-notice-against-chief-secretary-over-removal-of-state-lawyers/",
-  "GBHackers InfoSec:https://gbhackers.com/docker-sandboxes-vulnerability/",
-  "GBHackers InfoSec:https://gbhackers.com/usb2shell-linux-kernel-vulnerability/",
-  "The420 Cyber News India:https://the420.in/cisa-rejetto-typo3-checkpoint-vulnerability-security-warning/",
   "The420 Cyber News India:https://the420.in/ed-mahesh-timber-bank-fraud-aap-probe/",
   "The420 Cyber News India:https://the420.in/over-5-5-million-wordpress-sites-at-risk-from-actively-exploited-wp-rocket-flaw/",
   "GBHackers InfoSec:https://gbhackers.com/turnitin-cyberattack/",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
   "Dark Reading:https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
   "The Register Security:https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
-  "The Register Security:https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595"
+  "The Register Security:https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33562",
+  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
+  "The Hacker News:https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+  "Security Affairs:https://securityaffairs.com/204654/cyber-crime/operation-silent-payout-hackers-steal-265000-through-legitimate-payment-systems.html",
+  "GBHackers InfoSec:https://gbhackers.com/woolworths-data-breach/",
+  "The Register Security:https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622"
 ]
