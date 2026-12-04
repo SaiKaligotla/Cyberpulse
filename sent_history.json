@@ -1,9 +1,4 @@
 [
-  "The Register Security:https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325",
-  "SecurityWeek:https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/",
-  "The420 Cyber News India:https://the420.in/goa-residents-lose-over-%e2%82%b970-crore-to-cybercrime-in-2026-says-dgp-alok-kumar/",
-  "The420 Cyber News India:https://the420.in/centre-reports-22151-digital-arrest-complaints-and-rs-850-crore-loss-to-supreme-court/",
-  "The420 Cyber News India:https://the420.in/gurugram-head-post-office-under-scanner-over-%e2%82%b95-50-lakh-rtgs-transfer-from-ppf-accounts/",
   "The420 Cyber News India:https://the420.in/andhra-pradesh-cid-launches-hunt-in-%e2%82%b97-crore-job-fraud-racket-two-arrested/",
   "The Hacker News:https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
   "The Hacker News:https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
@@ -498,5 +493,10 @@
   "Dark Reading:https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
   "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
   "SecurityWeek:https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/"
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/",
+  "GBHackers InfoSec:https://gbhackers.com/acronis-backup-vulnerability/",
+  "GBHackers InfoSec:https://gbhackers.com/critical-plc2shell-vulnerability/",
+  "GBHackers InfoSec:https://gbhackers.com/critical-veeam-backup-server-vulnerabilities/",
+  "GBHackers InfoSec:https://gbhackers.com/fake-google-translate/",
+  "SecurityWeek:https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
 ]
