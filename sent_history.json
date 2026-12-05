@@ -1,10 +1,4 @@
 [
-  "SecurityWeek:https://www.securityweek.com/easydns-data-breach-impacts-customer-information/",
-  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/01/huntress-managed-espm-discovers-remote-access-tools-across-windows-endpoints/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/01/the-com-sextortion-recruiter-jailed-uk/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/01/cobalt-continuous-pentest/",
   "GBHackers InfoSec:https://gbhackers.com/cisa-warns-of-artex-pentagi-and-hexstrike-frameworks/",
   "The420 Cyber News India:https://the420.in/surat-police-bust-%e2%82%b96-30-crore-cyber-fraud-ring-arrest-two-brothers-in-jharkhand/",
   "The420 Cyber News India:https://the420.in/eow-books-18-after-delhi-teacher-loses-%e2%82%b95-crore-in-bogus-rbi-investment-scam/",
@@ -498,5 +492,11 @@
   "GBHackers InfoSec:https://gbhackers.com/exploit-geovision-camera-software/",
   "GBHackers InfoSec:https://gbhackers.com/aws-launches-open-source-credential-daemon/",
   "The420 Cyber News India:https://the420.in/cricket-gear-fraud-bangladeshi-woman-player-gets-back-rs-15000-in-meerut/",
-  "The420 Cyber News India:https://the420.in/goa-police-senior-citizens-cybercrime-awareness/"
+  "The420 Cyber News India:https://the420.in/goa-police-senior-citizens-cybercrime-awareness/",
+  "The420 Cyber News India:https://the420.in/haryana-orders-cybersecurity-audit-across-all-departments-after-panchayat-account-breach/",
+  "The420 Cyber News India:https://the420.in/bhubaneswar-aso-job-recruitment-fraud/",
+  "The420 Cyber News India:https://the420.in/hyderabad-space-firm-email-fraud/",
+  "The420 Cyber News India:https://the420.in/jet-airways-cbi-bank-fraud-chargesheet/",
+  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+  "Dark Reading:https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks"
 ]
