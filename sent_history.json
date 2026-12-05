@@ -1,8 +1,4 @@
 [
-  "The Register Security:https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449",
-  "The Hacker News:https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
-  "The Hacker News:https://thehackernews.com/2026/11/switzerland-confirms-ai-assisted.html",
-  "The Hacker News:https://thehackernews.com/2026/11/unpatched-cacti-zero-day-enables-rce-in.html",
   "The Register Security:https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
   "The Register Security:https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
   "The Register Security:https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531",
@@ -498,5 +494,9 @@
   "The420 Cyber News India:https://the420.in/jharkhand-police-cybercrime-crackdown-70-arrested/",
   "The Hacker News:https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01"
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+  "The Hacker News:https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+  "The Hacker News:https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+  "The Register Security:https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264",
+  "The Register Security:https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325"
 ]
