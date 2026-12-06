@@ -1,9 +1,4 @@
 [
-  "Cloudflare Security:https://blog.cloudflare.com/varlock-joins-cloudflare/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/02/whatsapp-ios-update-iphone-malware/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/02/novee-infrastructure-pentesting/",
-  "SecurityWeek:https://www.securityweek.com/canada-confirms-government-data-stolen-in-cyberattack-as-carney-warns-of-ai-threat/",
-  "SecurityWeek:https://www.securityweek.com/federal-agencies-targeted-in-ai-assisted-attacks-as-cisa-fbi-release-guidance/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/02/hpe-sovereign-cloud-capabilities/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/02/fbi-tech-startup-investment-fraud/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/02/android-advanced-protection-features-update/",
@@ -498,5 +493,10 @@
   "The420 Cyber News India:https://the420.in/sri-lanka-remands-120-foreign-nationals-in-major-cybercrime-crackdown-after-chinese-tip-off/",
   "The Hacker News:https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
   "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/artex-flaw-turns-websites-platforms-attacker-commands",
-  "PortSwigger Web Security Research:https://portswigger.net/research/hypertext-mischief-language"
+  "PortSwigger Web Security Research:https://portswigger.net/research/hypertext-mischief-language",
+  "The Hacker News:https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+  "Security Affairs:https://securityaffairs.com/204778/breaking-news/security-affairs-malware-newsletter-round-125.html",
+  "The Register Security:https://www.theregister.com/security/2026/12/02/sponsored-youre-scaling-content-but-can-you-scale-trust/5312132",
+  "The Hacker News:https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+  "Krebs on Security:https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
 ]
