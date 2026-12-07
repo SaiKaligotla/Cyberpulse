@@ -1,10 +1,4 @@
 [
-  "The Register Security:https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385",
-  "The420 Cyber News India:https://the420.in/meta-faces-potential-eu-fine-over-facebook-instagram-scam-advertisements/",
-  "The420 Cyber News India:https://the420.in/azalea-data-breach-exposes-personal-information-of-87000-investors-in-singapore/",
-  "The420 Cyber News India:https://the420.in/uob-kay-hian-data-breach-may-expose-details-of-85000-clients-in-singapore/",
-  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/the-good-chocolate/",
-  "SecurityWeek:https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/",
   "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
   "Cloudflare Security:https://blog.cloudflare.com/project-quantum-leap/",
   "The Hacker News:https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
   "The Hacker News:https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
   "The Hacker News:https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-  "The Register Security:https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346"
+  "The Register Security:https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
+  "The420 Cyber News India:https://the420.in/madhya-pradesh-cuts-stamp-duty-on-cyber-fraud-refund-bonds-from-rs-1000-to-rs-100/",
+  "The420 Cyber News India:https://the420.in/15210-crore-us-healthcare-fraud-536000-fake-beneficiaries-ferraris-and-racehorses-bought/",
+  "The420 Cyber News India:https://the420.in/investment-fraud-losses-surge-to-rs-2623-crore-in-karnataka-during-2026/",
+  "The Register Security:https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
+  "Dark Reading:https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk"
 ]
