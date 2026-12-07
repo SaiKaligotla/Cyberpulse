@@ -1,10 +1,4 @@
 [
-  "GBHackers InfoSec:https://gbhackers.com/softwareok-supply-chain/",
-  "The420 Cyber News India:https://the420.in/delhi-police-bust-fake-currency-network-using-porter-delivery-app-seize-rs-7-lakh-in-faridabad/",
-  "The420 Cyber News India:https://the420.in/osaic-wealth-data-breach-financial-records/",
-  "The420 Cyber News India:https://the420.in/delhi-gst-fraud-aadhaar-pan-misuse/",
-  "The420 Cyber News India:https://the420.in/hyderabad-us-loan-fraud-racket/",
-  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
   "GBHackers InfoSec:https://gbhackers.com/high-severity-django4shell-vulnerability/",
   "GBHackers InfoSec:https://gbhackers.com/node-js-to-address-high-severity-security-flaws/",
   "GBHackers InfoSec:https://gbhackers.com/best-antivirus-software-for-startups/",
@@ -498,5 +492,11 @@
   "GBHackers InfoSec:https://gbhackers.com/snowsoul-ransomware-attack/",
   "GBHackers InfoSec:https://gbhackers.com/fake-adobe-update-emails/",
   "GBHackers InfoSec:https://gbhackers.com/openai-and-anthropic-discover-cryptographic-weaknesses/",
-  "GBHackers InfoSec:https://gbhackers.com/cisa-warns-of-microsoft-azure-api-management-vulnerability/"
+  "GBHackers InfoSec:https://gbhackers.com/cisa-warns-of-microsoft-azure-api-management-vulnerability/",
+  "The420 Cyber News India:https://the420.in/cyber-fraudsters-use-sachin-tendulkar-deepfake-video-to-cheat-meerut-doctor-of-rs-1-25-crore/",
+  "The420 Cyber News India:https://the420.in/taiwan-joins-us-investigation-into-illegal-ai-server-shipments-via-third-countries/",
+  "The Hacker News:https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+  "SecurityWeek:https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/zizmor-open-source-github-actions-security/",
+  "The420 Cyber News India:https://the420.in/pm-modi-ai-cybercrime-policing-directions/"
 ]
