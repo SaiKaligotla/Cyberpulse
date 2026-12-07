@@ -1,8 +1,4 @@
 [
-  "The Register Security:https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162",
-  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-  "The Register Security:https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
-  "The Register Security:https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
   "Dark Reading:https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
   "The420 Cyber News India:https://the420.in/former-executive-seeks-insolvency-proceedings-against-oberoi-hotels-over-rs-27-crore-claim/",
   "The420 Cyber News India:https://the420.in/south-korea-tightens-crypto-oversight-as-mandatory-central-bank-reporting-takes-effect-december-3/",
@@ -498,5 +494,9 @@
   "The420 Cyber News India:https://the420.in/consumer-court-holds-amazon-liable-for-service-deficiency-after-soap-bars-found-in-iphone-box/",
   "The420 Cyber News India:https://the420.in/surat-acb-arrests-senior-statistical-officer-taking-rs-17000-bribe-at-bsnl-bhavan/",
   "The420 Cyber News India:https://the420.in/punes-kashibai-navale-medical-college-loses-recognition-900-students-to-be-shifted/",
-  "The420 Cyber News India:https://the420.in/sri-lanka-cracks-down-on-international-cybercrime-network-arrests-120-foreign-nationals-including-39-chinese-citizens/"
+  "The420 Cyber News India:https://the420.in/sri-lanka-cracks-down-on-international-cybercrime-network-arrests-120-foreign-nationals-including-39-chinese-citizens/",
+  "The420 Cyber News India:https://the420.in/nsa-urges-immediate-shift-to-post-quantum-cryptography-amid-advancing-ai-and-quantum-risks/",
+  "GBHackers InfoSec:https://gbhackers.com/no-password-to-steal-how-passkeys-are-changing-gaming-account-security/",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33580",
+  "The Register Security:https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012"
 ]
