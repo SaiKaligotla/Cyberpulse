@@ -1,9 +1,4 @@
 [
-  "GBHackers InfoSec:https://gbhackers.com/vbulletin2shell-exploit/",
-  "GBHackers InfoSec:https://gbhackers.com/fake-gta-vi-launchers/",
-  "GBHackers InfoSec:https://gbhackers.com/lapdogs-cyberattack-network/",
-  "GBHackers InfoSec:https://gbhackers.com/multiple-mcp-server-vulnerabilities/",
-  "Security Affairs:https://securityaffairs.com/204603/hacking/critical-vbulletin-flaw-allows-remote-code-execution-without-login.html",
   "GBHackers InfoSec:https://gbhackers.com/fake-captcha-checks/",
   "The420 Cyber News India:https://the420.in/bitcoin-crypto-crash-ai-quantum-threat/",
   "The Register Security:https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
@@ -498,5 +493,10 @@
   "The Hacker News:https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
-  "SecurityWeek:https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/"
+  "SecurityWeek:https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+  "The420 Cyber News India:https://the420.in/cyberattack-derails-japans-biggest-ipo-of-2026-after-thousands-of-confidential-files-stolen/",
+  "The420 Cyber News India:https://the420.in/teamviewer-issues-emergency-security-update-over-critical-remote-access-vulnerability/",
+  "The420 Cyber News India:https://the420.in/adani-plans-%e2%82%b91-lakh-crore-telangana-data-centre-investment-targets-1-5-gw-capacity/",
+  "The420 Cyber News India:https://the420.in/rbi-calls-for-stronger-banking-supervision-as-ai-agents-begin-handling-financial-transactions/",
+  "The420 Cyber News India:https://the420.in/germany-sets-quantum-security-deadlines-for-banks-and-insurers-amid-growing-encryption-threats/"
 ]
