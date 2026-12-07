@@ -1,10 +1,4 @@
 [
-  "GBHackers InfoSec:https://gbhackers.com/microsoft-ad-rms-attack/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
-  "The420 Cyber News India:https://the420.in/meta-faces-potential-rs-50000-crore-fine-in-europe-over-scam-ads/",
-  "The420 Cyber News India:https://the420.in/oracle-shares-first-%e2%82%b963000-crore-pentagon-deal-next-trumps-cyber-chief-pick-faces-conflict-of-interest-questions/",
-  "GBHackers InfoSec:https://gbhackers.com/wireshark-5-0-0-released/",
-  "GBHackers InfoSec:https://gbhackers.com/multiple-axios-vulnerabilities/",
   "GBHackers InfoSec:https://gbhackers.com/vbulletin2shell-exploit/",
   "GBHackers InfoSec:https://gbhackers.com/fake-gta-vi-launchers/",
   "GBHackers InfoSec:https://gbhackers.com/lapdogs-cyberattack-network/",
@@ -498,5 +492,11 @@
   "SecurityWeek:https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
   "The Hacker News:https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/"
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/",
+  "The Hacker News:https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+  "The Hacker News:https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
+  "SecurityWeek:https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/"
 ]
