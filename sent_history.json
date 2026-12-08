@@ -1,10 +1,4 @@
 [
-  "The420 Cyber News India:https://the420.in/king-charles-and-tech-giants-unveil-ten-principles-to-keep-ai-under-human-control/",
-  "The420 Cyber News India:https://the420.in/us-chip-curbs-trigger-tighter-bank-scrutiny-of-asian-ai-investments/",
-  "The420 Cyber News India:https://the420.in/bank-of-england-pushes-lenders-to-accelerate-quantum-security-upgrades/",
-  "The420 Cyber News India:https://the420.in/centre-launches-panchayat-advancement-index-3-0-to-strengthen-digital-rural-governance/",
-  "The420 Cyber News India:https://the420.in/india-launches-national-digital-registry-to-identify-and-verify-skill-trainers/",
-  "The420 Cyber News India:https://the420.in/poland-restricts-access-to-national-health-systems-after-cybersecurity-incident/",
   "The Hacker News:https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
   "PortSwigger Web Security Research:https://portswigger.net/research/the-bug-bounty-website-that-tried-to-hack-me",
   "Dark Reading:https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
   "Dark Reading:https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
   "The Hacker News:https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-  "Hackaday Security Hacks:https://hackaday.com/2026/12/04/this-week-in-security-air-force-cloud-breach-1password-hacked-usb2shell-crypto-bombshells/"
+  "Hackaday Security Hacks:https://hackaday.com/2026/12/04/this-week-in-security-air-force-cloud-breach-1password-hacked-usb2shell-crypto-bombshells/",
+  "The Register Security:https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33588",
+  "Dark Reading:https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
+  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+  "The Register Security:https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463"
 ]
