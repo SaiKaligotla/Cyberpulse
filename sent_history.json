@@ -1,10 +1,4 @@
 [
-  "Dark Reading:https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-  "The Register Security:https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33568",
-  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
-  "The Register Security:https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101",
   "The420 Cyber News India:https://the420.in/iran-backed-hackers-escalate-cyber-threats-against-us-and-uk-water-and-energy-systems/",
   "The Hacker News:https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
   "Dark Reading:https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
@@ -498,5 +492,11 @@
   "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
   "Cisco Talos Threat Intel:https://blog.talosintelligence.com/the-good-chocolate/",
   "Cisco Talos Threat Intel:https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
-  "Cloudflare Security:https://blog.cloudflare.com/project-quantum-leap/"
+  "Cloudflare Security:https://blog.cloudflare.com/project-quantum-leap/",
+  "The Hacker News:https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+  "The Hacker News:https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+  "The Hacker News:https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+  "The Register Security:https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33586",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33584"
 ]
