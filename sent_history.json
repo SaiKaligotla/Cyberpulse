@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-  "Security Affairs:https://securityaffairs.com/204621/security/eu-commission-it-outage-leaves-thousands-unable-to-work.html",
-  "SecurityWeek:https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/03/github-pull-request-security-checks/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/03/wireshark-5-0-0-released/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/03/crushmft-27-released/",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33574",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/03/freebsd-foundation-secure-boot/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/",
@@ -498,5 +492,11 @@
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/fido-alliance-pnpv-solution/",
   "The Hacker News:https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
   "The Register Security:https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932",
-  "The Register Security:https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769"
+  "The Register Security:https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769",
+  "The420 Cyber News India:https://the420.in/rbi-directs-banks-to-enforce-strict-consent-and-control-over-ai-agents/",
+  "The420 Cyber News India:https://the420.in/anthropic-ceo-rules-out-unilateral-us-ai-pause-without-china/",
+  "The420 Cyber News India:https://the420.in/openai-anthropic-ai-encryption-weaknesses-2/",
+  "The420 Cyber News India:https://the420.in/rbi-agentic-ai-banking-supervision-risks/",
+  "The420 Cyber News India:https://the420.in/bengaluru-cid-fake-parivahan-challan-cyber-fraud/",
+  "The420 Cyber News India:https://the420.in/madras-high-court-prabhu-ai-misuse/"
 ]
