@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-  "SecurityWeek:https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/",
-  "Hackaday Security Hacks:https://hackaday.com/2026/12/04/this-week-in-security-air-force-cloud-breach-1password-hacked-usb2shell-crypto-bombshells/",
-  "The Hacker News:https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-  "The Register Security:https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463",
-  "The420 Cyber News India:https://the420.in/cert-in-post-quantum-cryptography-advisory/",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33576",
   "The420 Cyber News India:https://the420.in/sanjay-bahl-lifetime-achievement-award-cert-in/",
   "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
@@ -498,5 +492,11 @@
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
   "SecurityWeek:https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
   "The Hacker News:https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-  "The Hacker News:https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html"
+  "The Hacker News:https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+  "The420 Cyber News India:https://the420.in/sap-addresses-61-security-vulnerabilities-two-carry-maximum-severity-rating/",
+  "The420 Cyber News India:https://the420.in/cisa-orders-us-agencies-to-secure-microsoft-exchange-servers-by-december-10/",
+  "The420 Cyber News India:https://the420.in/google-targets-contactless-banking-fraud-with-new-android-18-security-features/",
+  "The420 Cyber News India:https://the420.in/microsoft-calls-for-urgent-ai-safety-laws-seeks-government-powers-to-block-dangerous-models/",
+  "The420 Cyber News India:https://the420.in/new-york-times-sues-elon-musks-ai-company-over-grok-copyright-violations/",
+  "The420 Cyber News India:https://the420.in/hashicorp-restricts-software-releases-after-cyberattack-threatens-trusted-cloud-security-tools/"
 ]
