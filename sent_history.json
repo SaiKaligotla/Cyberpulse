@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-  "The Hacker News:https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-  "The Hacker News:https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
-  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
-  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238",
   "Dark Reading:https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
   "The Register Security:https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33568",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/illegal-telephone-exchange-trial-sc-blocks-court-witness-plea-for-two-investigators/",
   "The420 Cyber News India:https://the420.in/founders-of-once-1-1-billion-whiskey-brand-arrested-over-alleged-rs-2250-crore-fraud/",
   "The420 Cyber News India:https://the420.in/karnataka-police-bust-fake-sim-card-racket-in-tumakuru-seize-426-sims-and-arrest-three/",
-  "The420 Cyber News India:https://the420.in/neighbors-siphon-off-rs-4-20-lakh-in-17-upi-transfers-without-triggering-sms-alerts/"
+  "The420 Cyber News India:https://the420.in/neighbors-siphon-off-rs-4-20-lakh-in-17-upi-transfers-without-triggering-sms-alerts/",
+  "The420 Cyber News India:https://the420.in/malicious-apk-files-and-screen-sharing-cost-84-year-old-pune-resident-rs-13-50-lakh/",
+  "The Register Security:https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/the-good-chocolate/",
+  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
+  "Cloudflare Security:https://blog.cloudflare.com/project-quantum-leap/"
 ]
