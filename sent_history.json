@@ -1,10 +1,4 @@
 [
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-  "Cloudflare Security:https://blog.cloudflare.com/project-quantum-leap/",
-  "The Hacker News:https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33556",
-  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
   "The Hacker News:https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
   "The Hacker News:https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
   "The Hacker News:https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/investment-fraud-losses-surge-to-rs-2623-crore-in-karnataka-during-2026/",
   "The Register Security:https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159",
   "Dark Reading:https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
-  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk"
+  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+  "The420 Cyber News India:https://the420.in/hackers-steal-chilean-firms-payment-certificate-attempt-%e2%82%b92-4-crore-fraud-in-49-fake-transactions/",
+  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+  "The420 Cyber News India:https://the420.in/illegal-telephone-exchange-trial-sc-blocks-court-witness-plea-for-two-investigators/",
+  "The420 Cyber News India:https://the420.in/founders-of-once-1-1-billion-whiskey-brand-arrested-over-alleged-rs-2250-crore-fraud/",
+  "The420 Cyber News India:https://the420.in/karnataka-police-bust-fake-sim-card-racket-in-tumakuru-seize-426-sims-and-arrest-three/",
+  "The420 Cyber News India:https://the420.in/neighbors-siphon-off-rs-4-20-lakh-in-17-upi-transfers-without-triggering-sms-alerts/"
 ]
