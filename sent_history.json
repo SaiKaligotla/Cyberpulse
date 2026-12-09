@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
-  "Dark Reading:https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
-  "GBHackers InfoSec:https://gbhackers.com/google-chrome-to-display-warnings-older-https-certificates/",
-  "The Hacker News:https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
-  "The Register Security:https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
   "Security Affairs:https://securityaffairs.com/204669/hacking/u-s-cisa-adds-acronis-backup-flaw-to-its-known-exploited-vulnerabilities-catalog.html",
   "The Hacker News:https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
   "Dark Reading:https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
@@ -498,5 +492,11 @@
   "Security Affairs:https://securityaffairs.com/205011/data-breach/two-hacking-groups-claim-to-have-stolen-nearly-one-million-nestle-records.html",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
   "The Register Security:https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353",
-  "SecurityWeek:https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
+  "SecurityWeek:https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+  "The420 Cyber News India:https://the420.in/real-estate-developer-arrested-in-chennai-over-rs-22-50-crore-land-fraud-case/",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+  "Security Affairs:https://securityaffairs.com/204968/data-breach/doordash-data-breach-exposes-information-on-over-273-million-customers.html",
+  "GBHackers InfoSec:https://gbhackers.com/woolworths-shuts-down-online-shopping/",
+  "GBHackers InfoSec:https://gbhackers.com/australia-post-data-breach/",
+  "The Hacker News:https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html"
 ]
