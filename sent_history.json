@@ -1,10 +1,4 @@
 [
-  "GBHackers InfoSec:https://gbhackers.com/appviewx-strengthens-leadership-team-following-year-of-growth-and-product-expansion/",
-  "SecurityWeek:https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/",
-  "The Hacker News:https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/",
-  "The Hacker News:https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
   "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
   "The Hacker News:https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
   "Dark Reading:https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
   "Dark Reading:https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-  "The Register Security:https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839"
+  "The Register Security:https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
+  "The Hacker News:https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+  "The Hacker News:https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+  "SecurityWeek:https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+  "SecurityWeek:https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/netskope-skylight-agent-action-control/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/product-showcase-tenzir-security-data-pipeline-platform/"
 ]
