@@ -1,10 +1,4 @@
 [
-  "SecurityWeek:https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
-  "Security Affairs:https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html",
-  "The420 Cyber News India:https://the420.in/wanted-woman-behind-rs-400-crore-manipur-ponzi-scheme-arrested-after-three-month-hun/",
-  "The420 Cyber News India:https://the420.in/ahmedabad-hyqfin-forex-investment-fraud/",
-  "The420 Cyber News India:https://the420.in/arunachal-fake-osd-government-contract-fraud/",
-  "GBHackers InfoSec:https://gbhackers.com/mozilla-firefox-use-after-free-vulnerability/",
   "SecurityWeek:https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/",
   "The420 Cyber News India:https://the420.in/aspiring-actor-held-in-mumbai-with-weapons-worth-rs-30-lakh-and-fake-aadhaar-card/",
   "The420 Cyber News India:https://the420.in/hyderabad-daughter-mother-bank-fraud/",
@@ -498,5 +492,11 @@
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsma-26-344-01"
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsma-26-344-01",
+  "The420 Cyber News India:https://the420.in/maharashtra-fda-suspends-licence-of-gauri-khans-mumbai-restaurant-torii/",
+  "The Register Security:https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+  "The420 Cyber News India:https://the420.in/nestle-confirms-consumer-and-employee-data-breach-after-ransom-threat/"
 ]
