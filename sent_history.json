@@ -1,10 +1,4 @@
 [
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33578",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33570",
-  "The Register Security:https://www.theregister.com/security/2026/12/02/italy-fines-security-firm-2m-for-watching-the-watchmen/5314041",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/",
-  "Security Affairs:https://securityaffairs.com/204834/cyber-crime/transnet-declares-force-majeure-after-cyber-incident-disrupts-south-african-ports.html",
-  "The420 Cyber News India:https://the420.in/maharashtra-fda-suspends-licenses-of-12-quick-commerce-food-outlets-in-pune-over-safety-lapses/",
   "The420 Cyber News India:https://the420.in/consumer-court-holds-amazon-liable-for-service-deficiency-after-soap-bars-found-in-iphone-box/",
   "The420 Cyber News India:https://the420.in/surat-acb-arrests-senior-statistical-officer-taking-rs-17000-bribe-at-bsnl-bhavan/",
   "The420 Cyber News India:https://the420.in/punes-kashibai-navale-medical-college-loses-recognition-900-students-to-be-shifted/",
@@ -498,5 +492,11 @@
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/nudge-security-adaptive-risk-management/",
   "Dark Reading:https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
   "The Register Security:https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
-  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting"
+  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+  "The420 Cyber News India:https://the420.in/ed-sai-prakash-group-ponzi-assets/",
+  "The420 Cyber News India:https://the420.in/ed-salim-dola-drug-syndicate-assets/",
+  "GBHackers InfoSec:https://gbhackers.com/critical-microsoft-iis-nemesiis-vulnerability-2/",
+  "GBHackers InfoSec:https://gbhackers.com/palo-alto-networks-pan-os-vulnerabilities/",
+  "SecurityWeek:https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+  "The420 Cyber News India:https://the420.in/nvidia-warns-of-heavy-fines-over-possible-u-s-export-rule-violations-in-taiwan/"
 ]
