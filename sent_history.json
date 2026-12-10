@@ -1,9 +1,4 @@
 [
-  "GBHackers InfoSec:https://gbhackers.com/snowsoul-ransomware-attack/",
-  "GBHackers InfoSec:https://gbhackers.com/fake-adobe-update-emails/",
-  "GBHackers InfoSec:https://gbhackers.com/openai-and-anthropic-discover-cryptographic-weaknesses/",
-  "GBHackers InfoSec:https://gbhackers.com/cisa-warns-of-microsoft-azure-api-management-vulnerability/",
-  "The420 Cyber News India:https://the420.in/cyber-fraudsters-use-sachin-tendulkar-deepfake-video-to-cheat-meerut-doctor-of-rs-1-25-crore/",
   "The420 Cyber News India:https://the420.in/taiwan-joins-us-investigation-into-illegal-ai-server-shipments-via-third-countries/",
   "The Hacker News:https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
   "SecurityWeek:https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
@@ -498,5 +493,10 @@
   "GBHackers InfoSec:https://gbhackers.com/cairn-ai-cyberattacks/",
   "GBHackers InfoSec:https://gbhackers.com/mongodb-reports-40-security-flaws/",
   "GBHackers InfoSec:https://gbhackers.com/critical-fortinet-fortimanager-vulnerability/",
-  "SecurityWeek:https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/"
+  "SecurityWeek:https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+  "The Hacker News:https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
+  "Security Affairs:https://securityaffairs.com/205155/malware/turntag-malware-targets-us-water-utilities-through-exposed-industrial-controllers.html",
+  "The Hacker News:https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html",
+  "SecurityWeek:https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
 ]
