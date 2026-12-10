@@ -1,10 +1,4 @@
 [
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33580",
-  "The Register Security:https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
-  "The420 Cyber News India:https://the420.in/openai-and-anthropic-accelerate-safeguards-to-prevent-ai-driven-cryptographic-attacks/",
-  "The420 Cyber News India:https://the420.in/madagascar-issues-international-arrest-warrants-for-former-president-andry-rajoelina-and-ex-pm/",
-  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-  "The Register Security:https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
   "The Register Security:https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
   "Dark Reading:https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
   "The420 Cyber News India:https://the420.in/meity-ai-regulation-paper-delay/",
@@ -498,5 +492,11 @@
   "GBHackers InfoSec:https://gbhackers.com/best-open-source-antivirus-software-top-10-free-tools-2027/",
   "The Hacker News:https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
   "The Hacker News:https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
-  "GBHackers InfoSec:https://gbhackers.com/best-xdr-platforms-for-small-businesses-2/"
+  "GBHackers InfoSec:https://gbhackers.com/best-xdr-platforms-for-small-businesses-2/",
+  "GBHackers InfoSec:https://gbhackers.com/best-antivirus-software-in-india-2/",
+  "GBHackers InfoSec:https://gbhackers.com/best-microsoft-defender-alternatives-2/",
+  "GBHackers InfoSec:https://gbhackers.com/hashicorp-suspends-terraform-cloud-services/",
+  "GBHackers InfoSec:https://gbhackers.com/caspian-raven-cyberattacks/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/hp-wolf-for-ai/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/hirundo-activationguard/"
 ]
