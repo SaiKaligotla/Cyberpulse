@@ -1,10 +1,4 @@
 [
-  "SecurityWeek:https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
-  "GBHackers InfoSec:https://gbhackers.com/parrot-os-7-5-released-with-new-hacking-tools/",
-  "GBHackers InfoSec:https://gbhackers.com/hackers-exploit-nvidia-gpu-driver-vulnerability/",
-  "GBHackers InfoSec:https://gbhackers.com/cyberattack-forces-lg-energy-solution-to-shut-down/",
-  "The420 Cyber News India:https://the420.in/iron-and-folic-acid-medicine-fails-quality-test-in-dehradun-distribution-stopped/",
-  "The420 Cyber News India:https://the420.in/cert-in-and-i4c-flag-growing-risk-of-ai-powered-exploits-in-digital-payments/",
   "SecurityWeek:https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
   "Security Affairs:https://securityaffairs.com/204856/security/microsoft-warns-of-actively-exploited-exchange-server-zero-day-vulnerability.html",
   "The420 Cyber News India:https://the420.in/wanted-woman-behind-rs-400-crore-manipur-ponzi-scheme-arrested-after-three-month-hun/",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
   "The420 Cyber News India:https://the420.in/investigation-begins-into-rs-1-28-crore-pwd-fraud-after-case-against-three-clerks/",
   "The420 Cyber News India:https://the420.in/counterfeit-pesticide-re-packing-unit-busted-in-budaun-320-filled-packets-seized/",
-  "The420 Cyber News India:https://the420.in/patna-high-court-issues-arrest-warrant-against-bihar-education-departments-additional-chief-secretary-orders-appearance-on-december-15/"
+  "The420 Cyber News India:https://the420.in/patna-high-court-issues-arrest-warrant-against-bihar-education-departments-additional-chief-secretary-orders-appearance-on-december-15/",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsma-26-344-01"
 ]
