@@ -1,10 +1,4 @@
 [
-  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
-  "The Hacker News:https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
-  "SecurityWeek:https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
-  "The420 Cyber News India:https://the420.in/cyberattack-derails-japans-biggest-ipo-of-2026-after-thousands-of-confidential-files-stolen/",
   "The420 Cyber News India:https://the420.in/teamviewer-issues-emergency-security-update-over-critical-remote-access-vulnerability/",
   "The420 Cyber News India:https://the420.in/adani-plans-%e2%82%b91-lakh-crore-telangana-data-centre-investment-targets-1-5-gw-capacity/",
   "The420 Cyber News India:https://the420.in/rbi-calls-for-stronger-banking-supervision-as-ai-agents-begin-handling-financial-transactions/",
@@ -498,5 +492,11 @@
   "SecurityWeek:https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
   "SecurityWeek:https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/netskope-skylight-agent-action-control/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/product-showcase-tenzir-security-data-pipeline-platform/"
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/product-showcase-tenzir-security-data-pipeline-platform/",
+  "The Hacker News:https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
+  "The Hacker News:https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
+  "Security Affairs:https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+  "Dark Reading:https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
+  "Security Affairs:https://securityaffairs.com/205204/data-breach/nestle-confirms-data-breach-after-two-hacking-groups-claim-to-have-stolen-nearly-one-million-records.html"
 ]
