@@ -1,10 +1,4 @@
 [
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/the-good-chocolate/",
-  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
-  "Cloudflare Security:https://blog.cloudflare.com/project-quantum-leap/",
-  "The Hacker News:https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-  "The Hacker News:https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
   "The Hacker News:https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
   "The Register Security:https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33586",
@@ -498,5 +492,11 @@
   "GBHackers InfoSec:https://gbhackers.com/cloudflare-forced-to-shut-down-1-1-1-1-dns-service-in-belgium/",
   "The Hacker News:https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
   "The420 Cyber News India:https://the420.in/fake-apk-fraud-india-133-crore/",
-  "The420 Cyber News India:https://the420.in/india-whatsapp-sim-binding-rules/"
+  "The420 Cyber News India:https://the420.in/india-whatsapp-sim-binding-rules/",
+  "GBHackers InfoSec:https://gbhackers.com/vapor-panda-cyberattacks/",
+  "The420 Cyber News India:https://the420.in/kroger-faces-federal-investigation-over-perm-filings-following-2025-corporate-layoffs/",
+  "The420 Cyber News India:https://the420.in/us-raises-minimum-wage-thresholds-for-h-1b-workers-and-eb-2-eb-3-green-card-applicants/",
+  "The420 Cyber News India:https://the420.in/nvidia-jensen-huang-china-chip-smuggling/",
+  "The420 Cyber News India:https://the420.in/megaspeed-nvidia-chip-smuggling-china/",
+  "GBHackers InfoSec:https://gbhackers.com/personal-email-redirects/"
 ]
