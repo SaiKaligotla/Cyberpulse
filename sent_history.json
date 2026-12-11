@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-  "The Register Security:https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33586",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33584",
-  "The420 Cyber News India:https://the420.in/us-state-department-payment-system-cyberattack/",
-  "The420 Cyber News India:https://the420.in/karnataka-cid-fake-parivahan-cyber-fraud/",
   "The420 Cyber News India:https://the420.in/india-cbi-global-fugitive-extradition-drive/",
   "The Register Security:https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073",
   "The Register Security:https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/us-raises-minimum-wage-thresholds-for-h-1b-workers-and-eb-2-eb-3-green-card-applicants/",
   "The420 Cyber News India:https://the420.in/nvidia-jensen-huang-china-chip-smuggling/",
   "The420 Cyber News India:https://the420.in/megaspeed-nvidia-chip-smuggling-china/",
-  "GBHackers InfoSec:https://gbhackers.com/personal-email-redirects/"
+  "GBHackers InfoSec:https://gbhackers.com/personal-email-redirects/",
+  "The420 Cyber News India:https://the420.in/ed-files-money-laundering-complaint-against-retired-ias-officer-indreswar-kalita-and-wife-over-alleged-rs-5-65-crore-disproportionate-assets/",
+  "The420 Cyber News India:https://the420.in/ed-attaches-assets-worth-rs-7-97-crore-in-drug-network-linked-to-dawood-aide-salim-dola/",
+  "GBHackers InfoSec:https://gbhackers.com/phantompulse-malware-attack/",
+  "The Hacker News:https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+  "GBHackers InfoSec:https://gbhackers.com/citrix-netscaler-console-vulnerabilities/",
+  "GBHackers InfoSec:https://gbhackers.com/nestle-confirms-cyberattack/"
 ]
