@@ -1,10 +1,4 @@
 [
-  "The Register Security:https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650",
-  "The Hacker News:https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-  "GBHackers InfoSec:https://gbhackers.com/nsa-considers-sweeping-restrictions-on-ai/",
-  "The Register Security:https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
-  "The Register Security:https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/07/hisense-tv-tracking-vidaa/",
   "The Register Security:https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
@@ -498,5 +492,11 @@
   "SecurityWeek:https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/"
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
+  "The420 Cyber News India:https://the420.in/i4c-arrests-49-suspects-in-eight-state-crackdown-on-fake-apk-cyber-fraud-networks/",
+  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
+  "The420 Cyber News India:https://the420.in/lawyers-dispute-rs-858-crore-fee-split-after-anthropics-rs-12750-crore-copyright-settlement/",
+  "The420 Cyber News India:https://the420.in/trump-signs-executive-order-urging-states-to-try-violent-juvenile-offenders-as-adults/",
+  "The Register Security:https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077",
+  "The Hacker News:https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html"
 ]
