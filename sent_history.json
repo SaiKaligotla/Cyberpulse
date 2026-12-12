@@ -1,10 +1,4 @@
 [
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/08/mika-newton-xcures-health-data-resilience/",
-  "Security Affairs:https://securityaffairs.com/204790/intelligence/ai-and-hybrid-warfare-mi6-warns-of-growing-threats-to-democracies.html",
-  "Dark Reading:https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
-  "Dark Reading:https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
-  "The Register Security:https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707",
-  "The Hacker News:https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
   "The Register Security:https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
   "The Hacker News:https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
   "The Register Security:https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595",
@@ -498,5 +492,11 @@
   "GBHackers InfoSec:https://gbhackers.com/deloitte-data-breach/",
   "GBHackers InfoSec:https://gbhackers.com/coba-malware-microsoft-signed-dlls/",
   "Krebs on Security:https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-  "The Register Security:https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457"
+  "The Register Security:https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457",
+  "The Hacker News:https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+  "The Hacker News:https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+  "SecurityWeek:https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+  "Security Affairs:https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html",
+  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33590"
 ]
