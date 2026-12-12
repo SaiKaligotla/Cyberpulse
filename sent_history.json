@@ -1,10 +1,4 @@
 [
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
   "SecurityWeek:https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
   "The Hacker News:https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
@@ -498,5 +492,11 @@
   "PortSwigger Web Security Research:https://portswigger.net/research/racing-past-https-first",
   "SecurityWeek:https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
   "The Hacker News:https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-  "The Register Security:https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692"
+  "The Register Security:https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+  "Hackaday Security Hacks:https://hackaday.com/2026/12/07/inside-a-trojan-power-strip/",
+  "Security Affairs:https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html",
+  "SecurityWeek:https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33608"
 ]
