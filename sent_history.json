@@ -1,10 +1,4 @@
 [
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-  "SecurityWeek:https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
-  "The Hacker News:https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-  "The Hacker News:https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-  "The420 Cyber News India:https://the420.in/sap-addresses-61-security-vulnerabilities-two-carry-maximum-severity-rating/",
-  "The420 Cyber News India:https://the420.in/cisa-orders-us-agencies-to-secure-microsoft-exchange-servers-by-december-10/",
   "The420 Cyber News India:https://the420.in/google-targets-contactless-banking-fraud-with-new-android-18-security-features/",
   "The420 Cyber News India:https://the420.in/microsoft-calls-for-urgent-ai-safety-laws-seeks-government-powers-to-block-dangerous-models/",
   "The420 Cyber News India:https://the420.in/new-york-times-sues-elon-musks-ai-company-over-grok-copyright-violations/",
@@ -498,5 +492,11 @@
   "Hackaday Security Hacks:https://hackaday.com/2026/12/07/inside-a-trojan-power-strip/",
   "Security Affairs:https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html",
   "SecurityWeek:https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33608"
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33608",
+  "The420 Cyber News India:https://the420.in/researcher-claims-flaws-in-nigeria-and-ethiopia-systems-exposed-millions-of-records/",
+  "The420 Cyber News India:https://the420.in/unverified-lenders-and-upfront-charges-mark-rising-threat-of-fake-loan-apps/",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
 ]
