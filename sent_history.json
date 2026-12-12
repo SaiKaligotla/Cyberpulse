@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-  "Dark Reading:https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-  "The Hacker News:https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-  "Hackaday Security Hacks:https://hackaday.com/2026/12/04/this-week-in-security-air-force-cloud-breach-1password-hacked-usb2shell-crypto-bombshells/",
-  "The Register Security:https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33588",
   "Dark Reading:https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
   "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
   "Cisco Talos Threat Intel:https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
   "The Register Security:https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
   "Dark Reading:https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
-  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk"
+  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+  "The Hacker News:https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+  "The Hacker News:https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+  "The Register Security:https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
+  "The Register Security:https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073",
+  "The Register Security:https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992"
 ]
