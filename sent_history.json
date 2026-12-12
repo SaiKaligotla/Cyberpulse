@@ -1,9 +1,4 @@
 [
-  "Dark Reading:https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
-  "The Register Security:https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463",
-  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
   "Dark Reading:https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
   "Security Affairs:https://securityaffairs.com/205011/data-breach/two-hacking-groups-claim-to-have-stolen-nearly-one-million-nestle-records.html",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
@@ -498,5 +493,10 @@
   "The Hacker News:https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
   "The Register Security:https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
   "The Register Security:https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073",
-  "The Register Security:https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992"
+  "The Register Security:https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+  "The Register Security:https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
+  "The Register Security:https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941",
+  "The Hacker News:https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932",
+  "The Register Security:https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769"
 ]
