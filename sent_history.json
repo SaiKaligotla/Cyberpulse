@@ -1,10 +1,4 @@
 [
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-  "Security Affairs:https://securityaffairs.com/204968/data-breach/doordash-data-breach-exposes-information-on-over-273-million-customers.html",
-  "GBHackers InfoSec:https://gbhackers.com/woolworths-shuts-down-online-shopping/",
-  "GBHackers InfoSec:https://gbhackers.com/australia-post-data-breach/",
-  "The Hacker News:https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-  "The420 Cyber News India:https://the420.in/us-law-firm-quinn-emanuel-moves-federal-court-to-recover-rs-161-crore-stolen-tax-refund/",
   "The420 Cyber News India:https://the420.in/madhya-pradesh-loses-rs-728-crore-to-cyber-fraud-in-three-years-only-7-14-recovered/",
   "The420 Cyber News India:https://the420.in/nvidia-legal-head-details-megaspeed-sales-ban-after-ceo-says-i-dont-recall-260-times/",
   "The420 Cyber News India:https://the420.in/new-york-times-sues-spacex-ai-unit-over-alleged-copyright-infringement-by-grok/",
@@ -498,5 +492,11 @@
   "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
   "Dark Reading:https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
   "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/"
+  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/",
+  "The420 Cyber News India:https://the420.in/high-court-digital-arrest-bail-denied/",
+  "The420 Cyber News India:https://the420.in/trichy-collector-whatsapp-impersonation-fraud/",
+  "The420 Cyber News India:https://the420.in/bengaluru-central-cybercrime-hotspot-fraud/",
+  "The420 Cyber News India:https://the420.in/singapore-changi-airport-university-cyberattacks/",
+  "The420 Cyber News India:https://the420.in/european-airlines-cyberattack-passenger-data-breach/",
+  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast"
 ]
