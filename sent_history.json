@@ -1,10 +1,4 @@
 [
-  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694",
-  "The Hacker News:https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-  "The Register Security:https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595",
-  "The Register Security:https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622",
-  "The Register Security:https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326",
-  "The420 Cyber News India:https://the420.in/microsoft-december-patch-tuesday-zero-days/",
   "GBHackers InfoSec:https://gbhackers.com/critical-ivanti-vulnerabilities/",
   "GBHackers InfoSec:https://gbhackers.com/lawfulrat-malware-attack/",
   "The420 Cyber News India:https://the420.in/fbi-ai-global-sextortion-crackdown/",
@@ -498,5 +492,11 @@
   "SecurityWeek:https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
   "Security Affairs:https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html",
   "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33590"
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33590",
+  "The420 Cyber News India:https://the420.in/man-held-under-it-act-for-circulating-ai-generated-video-of-vda-vice-chairman-purna-bora/",
+  "The420 Cyber News India:https://the420.in/retired-sub-inspector-duped-of-rs-10-lakh-in-ghazipur-digital-arrest-fraud/",
+  "The420 Cyber News India:https://the420.in/police-book-three-directors-over-alleged-rs-19-35-lakh-school-franchise-cheating/",
+  "The Hacker News:https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+  "The Hacker News:https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
 ]
