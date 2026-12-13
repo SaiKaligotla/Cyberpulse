@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-  "The Hacker News:https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-  "The Hacker News:https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-  "Dark Reading:https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
-  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-  "SecurityWeek:https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
   "Dark Reading:https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
   "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
   "The Register Security:https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/up-cabinet-approves-rs-512-51-crore-state-data-center-2-in-lucknow/",
   "The420 Cyber News India:https://the420.in/tamil-nadu-police-arrest-jamshedpur-man-in-rs-50-crore-cyber-fraud-case/",
   "The420 Cyber News India:https://the420.in/agra-man-uncovers-26-foreign-linked-betting-websites-after-friend-loses-rs-9-lakh/",
-  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork"
+  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+  "The420 Cyber News India:https://the420.in/irdai-fines-hdfc-ergo-rs-2-crore-orders-refund-of-excess-loan-insurance-premiums/",
+  "Security Affairs:https://securityaffairs.com/205420/malware/security-affairs-malware-newsletter-round-126.html",
+  "The Hacker News:https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+  "The Hacker News:https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+  "The Hacker News:https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
 ]
