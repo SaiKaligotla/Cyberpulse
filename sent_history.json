@@ -1,9 +1,4 @@
 [
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33594",
-  "GBHackers InfoSec:https://gbhackers.com/uk-government-unveils-national-cyber-action-plan/",
-  "SecurityWeek:https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
-  "SecurityWeek:https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/",
-  "The420 Cyber News India:https://the420.in/california-man-admits-defrauding-amazon-of-%e2%82%b9216-crore-using-shell-companies/",
   "The420 Cyber News India:https://the420.in/gujarat-police-arrest-18-year-old-for-selling-2171-malware-apks-to-cybercriminals/",
   "The420 Cyber News India:https://the420.in/elderly-dehradun-man-cheated-of-%e2%82%b913-50-lakh-over-deceased-sons-insurance-policy/",
   "The420 Cyber News India:https://the420.in/delhi-police-save-%e2%82%b95-35-crore-across-six-states-in-digital-arrest-cyber-fraud-cases/",
@@ -498,5 +493,10 @@
   "The420 Cyber News India:https://the420.in/who-takes-responsibility-when-ai-gets-it-wrong-salesforce-raises-key-questions/",
   "The420 Cyber News India:https://the420.in/ai-agent-spends-54-hours-inside-financial-firm-reaches-1-56-crore-records/",
   "The420 Cyber News India:https://the420.in/from-stolen-data-to-empty-shelves-woolworths-cyberattack-deepens/",
-  "The420 Cyber News India:https://the420.in/telangana-returns-%e2%82%b9195-56-crore-to-over-37000-cyber-fraud-victims-in-2026/"
+  "The420 Cyber News India:https://the420.in/telangana-returns-%e2%82%b9195-56-crore-to-over-37000-cyber-fraud-victims-in-2026/",
+  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
+  "The420 Cyber News India:https://the420.in/failed-aadhaar-verification-exposes-ctet-fraud-in-prayagraj-four-arrested/",
+  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+  "Security Affairs:https://securityaffairs.com/205441/ai/security-affairs-ai-cybersecurity-newsletter-round-12.html",
+  "The Register Security:https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739"
 ]
