@@ -1,10 +1,4 @@
 [
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-  "The Hacker News:https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-  "The Hacker News:https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-  "Dark Reading:https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-  "The Register Security:https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
   "The Hacker News:https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
   "The Hacker News:https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
   "SecurityWeek:https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
   "The Hacker News:https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
   "The Hacker News:https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
-  "The Register Security:https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535"
+  "The Register Security:https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
+  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33600",
+  "Microsoft Security Blog:https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
+  "The Register Security:https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06"
 ]
