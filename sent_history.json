@@ -1,10 +1,4 @@
 [
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsma-26-344-01",
   "The420 Cyber News India:https://the420.in/maharashtra-fda-suspends-licence-of-gauri-khans-mumbai-restaurant-torii/",
   "The Register Security:https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
   "The Hacker News:https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
   "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/"
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/14/pre-security-forenseek/",
+  "The420 Cyber News India:https://the420.in/up-stf-and-gujarat-police-arrest-fugitive-accused-in-rs-1-40-crore-investment-scam/",
+  "The420 Cyber News India:https://the420.in/supreme-court-pulls-up-cbi-over-builder-bank-scam-probe-asks-why-top-officials-are-spared/",
+  "The420 Cyber News India:https://the420.in/ai-generated-books-fake-authors-and-inflated-prices-madras-high-court-raises-questions-over-tamil-nadu-book-procurement-scam/",
+  "The420 Cyber News India:https://the420.in/gujarat-cyber-police-bust-rs-1-5-crore-interstate-fraud-network-arrest-four-in-vadodara/",
+  "The420 Cyber News India:https://the420.in/sheikhpura-si-held-for-alleged-links-with-solver-gang-in-ctet-rigging-racket/",
+  "The420 Cyber News India:https://the420.in/telangana-man-held-for-cheating-15-job-seekers-of-rs-1-crore-with-israel-job-promises/"
 ]
