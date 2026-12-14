@@ -1,10 +1,4 @@
 [
-  "Cloudflare Security:https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
-  "The420 Cyber News India:https://the420.in/trumps-visa-restrictions-on-75-countries-face-legal-setback-as-us-court-orders-review-of-38000-pending-applications/",
-  "The420 Cyber News India:https://the420.in/jane-street-gets-tribunal-nod-for-access-to-counterparty-order-logs-in-%e2%82%b94843-crore-case/",
-  "The420 Cyber News India:https://the420.in/bse-suspends-spicejet-trading-after-carrier-fails-to-submit-quarterly-results/",
-  "The420 Cyber News India:https://the420.in/bihar-doctors-biometric-attendance-fraud-nmc/",
   "GBHackers InfoSec:https://gbhackers.com/critical-papercut-ng-mf-vulnerabilities/",
   "GBHackers InfoSec:https://gbhackers.com/14-apache-http-server-vulnerabilities/",
   "GBHackers InfoSec:https://gbhackers.com/cairn-ai-cyberattacks/",
@@ -498,5 +492,11 @@
   "GBHackers InfoSec:https://gbhackers.com/microsoft-teams-exploited-2/",
   "GBHackers InfoSec:https://gbhackers.com/best-free-siem-tools/",
   "GBHackers InfoSec:https://gbhackers.com/best-siem-tools-for-healthcare/",
-  "The Hacker News:https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html"
+  "The Hacker News:https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+  "The420 Cyber News India:https://the420.in/over-22600-tonnes-of-stolen-coal-recovered-since-june-under-cisf-anti-theft-drive/",
+  "The420 Cyber News India:https://the420.in/dri-intercepts-rs-18-68-crore-contraband-hidden-behind-declared-fruit-consignments/",
+  "The420 Cyber News India:https://the420.in/hackers-exploit-vite-vulnerability-to-steal-credentials-from-ai-coding-tools/",
+  "GBHackers InfoSec:https://gbhackers.com/zotero-mcp-server/",
+  "SecurityWeek:https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/",
+  "Security Affairs:https://securityaffairs.com/205496/cyber-crime/reserve-bank-goes-offline-as-new-zealand-faces-rising-cyber-threats.html"
 ]
