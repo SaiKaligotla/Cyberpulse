@@ -1,10 +1,4 @@
 [
-  "SecurityWeek:https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/",
-  "SecurityWeek:https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
-  "The Register Security:https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202",
-  "The Hacker News:https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-  "The Hacker News:https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/",
   "The420 Cyber News India:https://the420.in/man-posing-as-nhai-director-general-arrested-at-gaya-junction-in-multi-crore-fraud-case/",
   "The420 Cyber News India:https://the420.in/maharashtra-cyber-arrests-20-year-old-kerala-student-for-selling-3-75-lakh-sbi-customer-records-on-dark-web/",
@@ -498,5 +492,11 @@
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05"
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15"
 ]
