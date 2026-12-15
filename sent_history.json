@@ -1,10 +1,4 @@
 [
-  "GBHackers InfoSec:https://gbhackers.com/gitlab-19-2-adds-hidden-prompt-injection-instructions/",
-  "Security Affairs:https://securityaffairs.com/205256/intelligence/foreign-nation-state-actors-reportedly-breaches-two-us-cyber-command-networks.html",
-  "Security Affairs:https://securityaffairs.com/205223/hacking/u-s-cisa-adds-jetbrains-teamcity-fortinet-and-palo-alto-networks-pan-os-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-  "The420 Cyber News India:https://the420.in/hyderabad-police-operation-octopus-cyber-fraud-arrests/",
-  "The420 Cyber News India:https://the420.in/supreme-court-uttar-pradesh-judicial-vacancies/",
-  "The420 Cyber News India:https://the420.in/indian-passenger-arrested-at-bangkok-airport-with-undeclared-foreign-currency-worth-over-rs-1-2-crore/",
   "The420 Cyber News India:https://the420.in/nigeria-confirms-immigration-database-cyberattack-amid-claims-global-leaders-passports-were-exposed/",
   "The420 Cyber News India:https://the420.in/yes-bank-suraksha-arc-loan-fraud/",
   "GBHackers InfoSec:https://gbhackers.com/malicious-git-projects/",
@@ -498,5 +492,11 @@
   "SecurityWeek:https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/",
   "The420 Cyber News India:https://the420.in/satellite-internet-push-starlink-seeks-two-year-testing-permit-from-telecom-department/",
-  "The420 Cyber News India:https://the420.in/us-returned-neurosurgeon-cheated-of-rs-9-70-crore-and-seven-flats-in-hyderabad/"
+  "The420 Cyber News India:https://the420.in/us-returned-neurosurgeon-cheated-of-rs-9-70-crore-and-seven-flats-in-hyderabad/",
+  "GBHackers InfoSec:https://gbhackers.com/ai-attack-platform/",
+  "GBHackers InfoSec:https://gbhackers.com/critical-aws-vulnerabilities/",
+  "GBHackers InfoSec:https://gbhackers.com/microsoft-warns-ai-powered-hackers-can-gain-privileged-access/",
+  "GBHackers InfoSec:https://gbhackers.com/fake-github-releases/",
+  "SecurityWeek:https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/",
+  "SecurityWeek:https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/"
 ]
