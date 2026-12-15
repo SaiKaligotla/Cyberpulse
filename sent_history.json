@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-  "The Hacker News:https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-  "Security Affairs:https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-  "Dark Reading:https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
-  "Security Affairs:https://securityaffairs.com/205204/data-breach/nestle-confirms-data-breach-after-two-hacking-groups-claim-to-have-stolen-nearly-one-million-records.html",
   "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
   "GBHackers InfoSec:https://gbhackers.com/microsoft-365-phishing-trap/",
   "The Hacker News:https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
@@ -498,5 +492,11 @@
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
-  "Cloudflare Security:https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+  "Cloudflare Security:https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+  "The Hacker News:https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+  "The Hacker News:https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+  "The Hacker News:https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+  "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/14/litellm-24-7-million-funding/"
 ]
