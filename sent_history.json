@@ -1,10 +1,4 @@
 [
-  "Hackaday Security Hacks:https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/",
-  "The420 Cyber News India:https://the420.in/microsoft-sounds-fresh-cybersecurity-alarm-as-hackers-exploit-another-critical-windows-server-flaw/",
-  "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-  "The420 Cyber News India:https://the420.in/citrix-sounds-cybersecurity-alarm-over-six-critical-netscaler-vulnerabilities/",
-  "The420 Cyber News India:https://the420.in/cash-gold-and-property-papers-cbi-arrests-four-in-delhi-jal-board-bribery-crackdown/",
   "The420 Cyber News India:https://the420.in/millions-of-passport-records-exposed-uk-launches-probe-into-global-immigration-security-failures/",
   "The Hacker News:https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
   "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
@@ -498,5 +492,11 @@
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-  "The Hacker News:https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html"
+  "The Hacker News:https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+  "The Register Security:https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+  "The Hacker News:https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/",
+  "The Hacker News:https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+  "The Hacker News:https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
 ]
