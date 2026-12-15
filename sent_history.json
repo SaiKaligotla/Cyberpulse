@@ -1,10 +1,4 @@
 [
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33604",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33602",
-  "SecurityWeek:https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/bitgo-managed-security/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/itrs-agentic-sre-insights/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/",
   "The420 Cyber News India:https://the420.in/i4c-arrests-49-suspects-in-eight-state-crackdown-on-fake-apk-cyber-fraud-networks/",
   "Cisco Talos Threat Intel:https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
   "The420 Cyber News India:https://the420.in/lawyers-dispute-rs-858-crore-fee-split-after-anthropics-rs-12750-crore-copyright-settlement/",
@@ -498,5 +492,11 @@
   "The Register Security:https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
   "GBHackers InfoSec:https://gbhackers.com/fake-ukrainian-dating-app/",
   "The Hacker News:https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408"
+  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+  "The420 Cyber News India:https://the420.in/us-cybersecurity-firm-kryptos-logic-linked-to-predator-spyware-supply-chain/",
+  "The420 Cyber News India:https://the420.in/us-federal-court-strikes-down-trump-administration-immigration-conditions-on-state-emergency-funds/",
+  "The420 Cyber News India:https://the420.in/lt-and-nvidia-partner-on-indian-ai-computing-infrastructure-with-rs-218-60-crore-deal/",
+  "The420 Cyber News India:https://the420.in/karnataka-high-court-stays-probe-against-atlys-ceo-mohak-nahta-in-free-visa-offer-case/",
+  "The420 Cyber News India:https://the420.in/us-law-firm-kirkland-ellis-reports-network-breach-involving-confidential-files/",
+  "The420 Cyber News India:https://the420.in/sebi-proposes-24-month-inactivity-rule-and-debit-freeze-for-dormant-demat-accounts/"
 ]
