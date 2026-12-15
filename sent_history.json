@@ -1,10 +1,4 @@
 [
-  "The Register Security:https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-  "Dark Reading:https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
-  "The Register Security:https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
-  "The Register Security:https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
-  "SecurityWeek:https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
   "SecurityWeek:https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
   "Dark Reading:https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
@@ -498,5 +492,11 @@
   "Dark Reading:https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
   "The Register Security:https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33616",
-  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/"
+  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
+  "The Register Security:https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
+  "Security Affairs:https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html",
+  "Dark Reading:https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+  "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+  "Dark Reading:https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+  "The Register Security:https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850"
 ]
