@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-  "The Hacker News:https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-  "SecurityWeek:https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
-  "Security Affairs:https://securityaffairs.com/205338/data-breach/ryanair-wasnt-alone-wizz-air-and-jet2-confirm-data-breaches.html",
-  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33590",
   "The420 Cyber News India:https://the420.in/man-held-under-it-act-for-circulating-ai-generated-video-of-vda-vice-chairman-purna-bora/",
   "The420 Cyber News India:https://the420.in/retired-sub-inspector-duped-of-rs-10-lakh-in-ghazipur-digital-arrest-fraud/",
   "The420 Cyber News India:https://the420.in/police-book-three-directors-over-alleged-rs-19-35-lakh-school-franchise-cheating/",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/maharashtra-doctors-qr-code-verification/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/16/greg-frank-mace-ai-agent-audit-logs/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/16/0security-open-source-ai-security-agents/",
-  "The Hacker News:https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html"
+  "The Hacker News:https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+  "GBHackers InfoSec:https://gbhackers.com/critical-gitlab-vulnerability-3/",
+  "The Hacker News:https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+  "GBHackers InfoSec:https://gbhackers.com/randreaper-uefi-wiper/",
+  "The420 Cyber News India:https://the420.in/bitcoin-taproot-private-keys-signature-flaw/",
+  "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+  "SecurityWeek:https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
 ]
