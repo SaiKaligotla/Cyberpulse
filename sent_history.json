@@ -1,10 +1,4 @@
 [
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33608",
-  "The420 Cyber News India:https://the420.in/researcher-claims-flaws-in-nigeria-and-ethiopia-systems-exposed-millions-of-records/",
-  "The420 Cyber News India:https://the420.in/unverified-lenders-and-upfront-charges-mark-rising-threat-of-fake-loan-apps/",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
   "The420 Cyber News India:https://the420.in/deloitte-confirms-cyber-breach-at-us-office-affecting-employee-payroll-records/",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
@@ -498,5 +492,11 @@
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33628",
   "The Hacker News:https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-  "The Hacker News:https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html"
+  "The Hacker News:https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+  "The420 Cyber News India:https://the420.in/haryana-police-block-1-82-lakh-mobile-numbers-save-rs-288-crore-in-cyber-fraud-crackdown/",
+  "The420 Cyber News India:https://the420.in/cyber-fraudsters-pose-as-nia-cbi-ed-officials-to-cheat-61-year-old-nagpur-man-of-rs-18-50-lakh/",
+  "Dark Reading:https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+  "Krebs on Security:https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+  "The Register Security:https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+  "The Hacker News:https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html"
 ]
