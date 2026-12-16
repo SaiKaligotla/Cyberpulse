@@ -1,10 +1,4 @@
 [
-  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
-  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-  "The Hacker News:https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-  "The Hacker News:https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-  "The Register Security:https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371",
-  "The Register Security:https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073",
   "The Register Security:https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
   "The Register Security:https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
   "The Register Security:https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941",
@@ -498,5 +492,11 @@
   "The Register Security:https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
   "Cloudflare Security:https://blog.cloudflare.com/pq-your-domain/",
-  "Hackaday Security Hacks:https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/"
+  "Hackaday Security Hacks:https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/",
+  "The420 Cyber News India:https://the420.in/australia-ai-cyberattack-surge/",
+  "The420 Cyber News India:https://the420.in/india-australia-canada-ai-partnership/",
+  "The420 Cyber News India:https://the420.in/nvidia-china-ai-chip-shipments/",
+  "The420 Cyber News India:https://the420.in/trump-ai-safety-regulation/",
+  "The420 Cyber News India:https://the420.in/metlife-data-breach-cyberattack/",
+  "The420 Cyber News India:https://the420.in/redsys-payment-card-data-breach/"
 ]
