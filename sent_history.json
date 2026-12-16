@@ -1,10 +1,4 @@
 [
-  "SecurityWeek:https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
-  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-  "Dark Reading:https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
-  "PortSwigger Web Security Research:https://portswigger.net/research/racing-past-https-first",
-  "SecurityWeek:https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
-  "The Hacker News:https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
   "The Register Security:https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
@@ -498,5 +492,11 @@
   "Dark Reading:https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
   "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
   "Dark Reading:https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-  "The Register Security:https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850"
+  "The Register Security:https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+  "The Hacker News:https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+  "The Hacker News:https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+  "The Register Security:https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
 ]
