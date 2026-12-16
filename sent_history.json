@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-  "The420 Cyber News India:https://the420.in/cbi-arrests-two-cgst-superintendents-in-jammu-for-taking-rs-5-50-lakh-bribe/",
-  "SecurityWeek:https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
-  "The Hacker News:https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-  "The Register Security:https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
-  "Dark Reading:https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
   "Dark Reading:https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
   "The Hacker News:https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/fake-treatments-falsified-medical-records-and-insurance-claims-police-probe-55-cases-in-south-korea/",
   "The420 Cyber News India:https://the420.in/four-sentenced-to-prison-in-us-over-rs-2300-crore-covid-child-nutrition-fraud-scheme/",
   "The420 Cyber News India:https://the420.in/six-us-air-traffic-controllers-fired-over-timesheet-fraud-audit-launched-at-20-major-airports/",
-  "The420 Cyber News India:https://the420.in/rajasthan-police-arrest-gujarat-firm-director-in-rs-12-09-crore-online-gold-trading-fraud/"
+  "The420 Cyber News India:https://the420.in/rajasthan-police-arrest-gujarat-firm-director-in-rs-12-09-crore-online-gold-trading-fraud/",
+  "The Hacker News:https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+  "The Register Security:https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+  "The Register Security:https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
+  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
+  "Cloudflare Security:https://blog.cloudflare.com/pq-your-domain/",
+  "Hackaday Security Hacks:https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/"
 ]
