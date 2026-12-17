@@ -1,10 +1,4 @@
 [
-  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
-  "The420 Cyber News India:https://the420.in/failed-aadhaar-verification-exposes-ctet-fraud-in-prayagraj-four-arrested/",
-  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
-  "Security Affairs:https://securityaffairs.com/205441/ai/security-affairs-ai-cybersecurity-newsletter-round-12.html",
-  "The Register Security:https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
-  "The420 Cyber News India:https://the420.in/dead-mans-bank-accounts-used-in-cyber-fraud-bank-employee-among-five-arrested/",
   "The Hacker News:https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
   "The Register Security:https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534",
   "The Hacker News:https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/canada-ai-cyberattack-advisory-digital-disruptions/",
   "The420 Cyber News India:https://the420.in/uk-financial-system-cyberattack-ai-warning/",
   "The420 Cyber News India:https://the420.in/czech-interior-ministry-cyberattack-security-failures/",
-  "The420 Cyber News India:https://the420.in/voice-chat-app-cyber-fraud/"
+  "The420 Cyber News India:https://the420.in/voice-chat-app-cyber-fraud/",
+  "GBHackers InfoSec:https://gbhackers.com/linux-dirty-wrap-vulnerability-cve-2026-145930/",
+  "GBHackers InfoSec:https://gbhackers.com/inception-extortion-gang/",
+  "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/",
+  "GBHackers InfoSec:https://gbhackers.com/critical-php-vulnerabilities/",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33618"
 ]
