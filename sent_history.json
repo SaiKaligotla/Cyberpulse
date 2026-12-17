@@ -1,10 +1,4 @@
 [
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
-  "The Hacker News:https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-  "The Hacker News:https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-  "The Hacker News:https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
   "The Register Security:https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
   "The420 Cyber News India:https://the420.in/trezor-data-breach-exposes-over-1-14-lakh-customers-raises-physical-security-concerns/",
   "The420 Cyber News India:https://the420.in/cybersecurity-scare-leaves-employees-unable-to-access-retirement-savings/",
@@ -498,5 +492,11 @@
   "The Register Security:https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
   "The Hacker News:https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
   "The Hacker News:https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-  "The Register Security:https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290"
+  "The Register Security:https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+  "PortSwigger Web Security Research:https://portswigger.net/research/response-header-injection",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/",
+  "The Hacker News:https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
+  "The Hacker News:https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
+  "The Register Security:https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33622"
 ]
