@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
-  "The Register Security:https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534",
-  "The Hacker News:https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
-  "Hackaday Security Hacks:https://hackaday.com/2026/12/09/usb-password-manager-is-offline-by-design/",
-  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-  "The Register Security:https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
   "The Register Security:https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33594",
   "The Register Security:https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/",
   "GBHackers InfoSec:https://gbhackers.com/critical-php-vulnerabilities/",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33618"
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33618",
+  "GBHackers InfoSec:https://gbhackers.com/cpanel-server-exploitation/",
+  "GBHackers InfoSec:https://gbhackers.com/barracuda-email-security-gateway-vulnerability/",
+  "GBHackers InfoSec:https://gbhackers.com/hackers-exploit-critical-cisco-firewall-vpn-vulnerability/",
+  "The420 Cyber News India:https://the420.in/anthropic-suspends-work-with-mercor-after-november-cyberattack/",
+  "The420 Cyber News India:https://the420.in/googles-gemini-titanium-ai-finds-over-100-zero-day-flaws-in-48-hours/",
+  "GBHackers InfoSec:https://gbhackers.com/emperador-ransomware-gang/"
 ]
