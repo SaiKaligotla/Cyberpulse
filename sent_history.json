@@ -1,10 +1,4 @@
 [
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33622",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/14/sophos-healthcare-ransomware-attacks-report/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/14/aisoc-open-source-ai-soc/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/14/digital-identity-bribery-eu-wallet-credentials/",
-  "The420 Cyber News India:https://the420.in/g20-ai-cyberattacks-global-regulation/",
-  "GBHackers InfoSec:https://gbhackers.com/ai-powered-cyberattack-exposes-15-6-million-financial-records/",
   "The Hacker News:https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
   "Security Affairs:https://securityaffairs.com/205454/hacking/nemesiis-exploitation-hits-96-organizations-including-us-government.html",
   "The420 Cyber News India:https://the420.in/advocate-sticker-misuse-qr-verification/",
@@ -498,5 +492,11 @@
   "SecurityWeek:https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
   "The420 Cyber News India:https://the420.in/mallyas-troubles-continue-despite-%e2%82%b914000-crore-recovery-supreme-court-stays-high-court-order/",
   "The420 Cyber News India:https://the420.in/evil-twin-wi-fi-attacks-put-banking-and-social-media-data-at-risk-police-warn/",
-  "The Register Security:https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049"
+  "The Register Security:https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
+  "The420 Cyber News India:https://the420.in/ed-raids-nine-locations-in-kochi-and-malappuram-over-messi-kerala-visit-case/",
+  "The420 Cyber News India:https://the420.in/cisco-firewall-vpn-vulnerability-active-exploitation/",
+  "The420 Cyber News India:https://the420.in/hackers-breach-julia-ci-system-steal-aws-keys-and-pypi-tokens/",
+  "GBHackers InfoSec:https://gbhackers.com/critical-drupal-core-vulnerability/",
+  "GBHackers InfoSec:https://gbhackers.com/critical-sap-netweaver-authentication-bypass-vulnerability/",
+  "GBHackers InfoSec:https://gbhackers.com/microsoft-to-disable-smtp-auth-basic-authentication-in-exchange-online/"
 ]
