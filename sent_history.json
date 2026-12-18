@@ -1,10 +1,4 @@
 [
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33616",
-  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-  "The Register Security:https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
-  "Security Affairs:https://securityaffairs.com/205642/cyber-crime/trend-micro-confirms-partner-portal-leak-after-nemesiis-attack.html",
-  "Dark Reading:https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-  "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
   "Dark Reading:https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
   "The Register Security:https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
   "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -498,5 +492,11 @@
   "Security Affairs:https://securityaffairs.com/205878/uncategorized/commercial-spyware-vendor-candiru-used-zero-click-exploit-to-target-wechat-android-users.html",
   "Hackaday Security Hacks:https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-  "The Register Security:https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702"
+  "The Register Security:https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
+  "Dark Reading:https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+  "The Hacker News:https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+  "The Register Security:https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+  "Dark Reading:https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support"
 ]
