@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-  "The Hacker News:https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-  "The420 Cyber News India:https://the420.in/cbi-arrests-three-ed-officials-over-rs-1-crore-bribe-demand-from-delhi-businessman/",
-  "The420 Cyber News India:https://the420.in/cbi-arrests-three-ed-officers-in-%e2%82%b990-lakh-bribery-case-cricket-themed-code-revealed/",
-  "The420 Cyber News India:https://the420.in/maharashtra-police-trace-%e2%82%b995-lakh-digital-arrest-scam-to-tamil-nadu/",
-  "The420 Cyber News India:https://the420.in/kotak-bank-looks-to-expand-cybersecurity-allocation-from-rs-300-crore-to-rs-600-crore/",
   "The420 Cyber News India:https://the420.in/fake-ai-medical-bills-dating-app-extortion-and-trading-scams-cyberabad-police-arrest-12/",
   "The420 Cyber News India:https://the420.in/microsoft-nemesiis-flaw-takes-a-dangerous-turn-as-malware-spreads/",
   "The420 Cyber News India:https://the420.in/telangana-eagle-force-busts-international-drug-syndicate-22-arrested-across-states/",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/hong-kongs-interbank-clearing-operator-temporarily-shuts-website-over-cybersecurity-concerns/",
   "The Hacker News:https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
   "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02"
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13"
 ]
