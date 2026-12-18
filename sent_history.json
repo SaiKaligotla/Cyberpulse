@@ -1,10 +1,4 @@
 [
-  "Microsoft Security Blog:https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
-  "The Register Security:https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
-  "Security Affairs:https://securityaffairs.com/205549/cyber-crime/akira-ransomware-gang-disrupted-one-arrest-and-eur-3-million-seized.html",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
   "Cloudflare Security:https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
@@ -498,5 +492,11 @@
   "The Register Security:https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
   "The Register Security:https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494",
   "Security Affairs:https://securityaffairs.com/205806/laws-and-regulations/eu-fines-tiktok-a-record-e1-91-billion-over-addictive-design.html",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33638"
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33638",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33636",
+  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+  "The Register Security:https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535",
+  "The Register Security:https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
+  "The Register Security:https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143"
 ]
