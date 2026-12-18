@@ -1,10 +1,4 @@
 [
-  "The420 Cyber News India:https://the420.in/sukesh-chandrashekhars-%e2%82%b9217-crore-extortion-case-delhi-hc-grants-bail-to-two-rohini-jail-officials-rejects-pleas-of-five-others/",
-  "The420 Cyber News India:https://the420.in/australia-warns-banks-to-strengthen-cyber-defences-prepare-for-quantum-threats/",
-  "Dark Reading:https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
-  "Dark Reading:https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
-  "The Register Security:https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33616",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
   "The Register Security:https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
@@ -498,5 +492,11 @@
   "SecurityWeek:https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+  "Security Affairs:https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+  "Security Affairs:https://securityaffairs.com/205878/uncategorized/commercial-spyware-vendor-candiru-used-zero-click-exploit-to-target-wechat-android-users.html",
+  "Hackaday Security Hacks:https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+  "The Register Security:https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702"
 ]
