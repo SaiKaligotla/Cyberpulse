@@ -1,10 +1,4 @@
 [
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-  "The Hacker News:https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-  "The Register Security:https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
-  "The Hacker News:https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/",
   "The Hacker News:https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
   "The Hacker News:https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
   "The420 Cyber News India:https://the420.in/cbi-arrests-three-ed-officials-over-rs-1-crore-bribe-demand-from-delhi-businessman/",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/poland-rushes-to-rewrite-cybersecurity-laws-after-energy-attacks/",
   "The420 Cyber News India:https://the420.in/britain-faces-over-100-cyberattacks-a-week-watchdog-warns/",
   "The420 Cyber News India:https://the420.in/south-korea-summons-banking-giants-after-cyberattacks-expose-thousands-of-personal-records/",
-  "The420 Cyber News India:https://the420.in/fake-ott-subscription-renewal-emails-target-credit-card-users-kerala-police-issue-warning/"
+  "The420 Cyber News India:https://the420.in/fake-ott-subscription-renewal-emails-target-credit-card-users-kerala-police-issue-warning/",
+  "Dark Reading:https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+  "The420 Cyber News India:https://the420.in/seven-arrested-as-fake-government-apps-target-bank-accounts/",
+  "The420 Cyber News India:https://the420.in/hong-kongs-interbank-clearing-operator-temporarily-shuts-website-over-cybersecurity-concerns/",
+  "The Hacker News:https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02"
 ]
