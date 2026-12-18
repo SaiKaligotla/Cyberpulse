@@ -1,10 +1,4 @@
 [
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
-  "Dark Reading:https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
   "The Hacker News:https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
   "The Register Security:https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/south-korea-plans-20-year-prison-terms-for-hackers-as-data-breaches-triple/",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-  "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+  "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+  "The420 Cyber News India:https://the420.in/corporate-vpn-security-under-threat-from-critical-vulnerability/",
+  "The420 Cyber News India:https://the420.in/selling-old-currency-police-uncover-a-costly-trap/",
+  "The420 Cyber News India:https://the420.in/poland-rushes-to-rewrite-cybersecurity-laws-after-energy-attacks/",
+  "The420 Cyber News India:https://the420.in/britain-faces-over-100-cyberattacks-a-week-watchdog-warns/",
+  "The420 Cyber News India:https://the420.in/south-korea-summons-banking-giants-after-cyberattacks-expose-thousands-of-personal-records/",
+  "The420 Cyber News India:https://the420.in/fake-ott-subscription-renewal-emails-target-credit-card-users-kerala-police-issue-warning/"
 ]
