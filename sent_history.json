@@ -1,10 +1,4 @@
 [
-  "SecurityWeek:https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
-  "The420 Cyber News India:https://the420.in/australia-faces-major-cyberattack-crisis-one-attack-every-six-minutes-woolworths-loses-over-%e2%82%b91000-crore/",
-  "The420 Cyber News India:https://the420.in/incognito-mode-browser-tracking/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/16/askeal-starter/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/16/endor-labs-ai-agents-cybersecurity-guardrails/",
   "GBHackers InfoSec:https://gbhackers.com/fortinet-fortiweb-vulnerability/",
   "The420 Cyber News India:https://the420.in/ai-flags-500-research-papers-nobel-prize-winner/",
   "The420 Cyber News India:https://the420.in/maharashtra-doctors-qr-code-verification/",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/former-cooperative-bank-cbs-in-charge-arrested-in-rs-80-56-crore-shivpuri-scam/",
   "The420 Cyber News India:https://the420.in/rs-6-crore-kcc-loan-fraud-surfaces-at-icici-bank-in-raisen-former-manager-absconding/",
   "GBHackers InfoSec:https://gbhackers.com/iran-linked-fake-cbs-news-websites/",
-  "GBHackers InfoSec:https://gbhackers.com/new-suomirat-rust-based-backdoor/"
+  "GBHackers InfoSec:https://gbhackers.com/new-suomirat-rust-based-backdoor/",
+  "GBHackers InfoSec:https://gbhackers.com/apache-traffic-server-hit/",
+  "The Hacker News:https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+  "The Hacker News:https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+  "The Register Security:https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
+  "The Hacker News:https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+  "The Register Security:https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010"
 ]
