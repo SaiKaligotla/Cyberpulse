@@ -1,10 +1,4 @@
 [
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-  "The Register Security:https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880",
-  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33628",
   "The Hacker News:https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
   "The Hacker News:https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
   "The420 Cyber News India:https://the420.in/haryana-police-block-1-82-lakh-mobile-numbers-save-rs-288-crore-in-cyber-fraud-crackdown/",
@@ -498,5 +492,11 @@
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
   "The Register Security:https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
   "SecurityWeek:https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-  "The Hacker News:https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html"
+  "The Hacker News:https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+  "Dark Reading:https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+  "The Register Security:https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
+  "The Hacker News:https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+  "The Hacker News:https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+  "The Register Security:https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
+  "The Register Security:https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639"
 ]
