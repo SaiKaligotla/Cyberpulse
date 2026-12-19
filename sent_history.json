@@ -1,8 +1,4 @@
 [
-  "GBHackers InfoSec:https://gbhackers.com/critical-gitlab-vulnerability-3/",
-  "The Hacker News:https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-  "GBHackers InfoSec:https://gbhackers.com/randreaper-uefi-wiper/",
-  "The420 Cyber News India:https://the420.in/bitcoin-taproot-private-keys-signature-flaw/",
   "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
   "SecurityWeek:https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
   "GBHackers InfoSec:https://gbhackers.com/24-year-old-oracle-database-flaw-lets-hackers-execute-malicious-code-without-authentication/",
@@ -498,5 +494,9 @@
   "The Register Security:https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
   "The420 Cyber News India:https://the420.in/six-booked-in-etah-for-selling-enemy-property-for-rs-16-lakh/",
   "The420 Cyber News India:https://the420.in/draftkings-alleged-data-leak-dark-web/",
-  "Security Affairs:https://securityaffairs.com/205921/ai/artex-cyberstrikeai-and-more-tracking-the-rise-of-offensive-ai-frameworks.html"
+  "Security Affairs:https://securityaffairs.com/205921/ai/artex-cyberstrikeai-and-more-tracking-the-rise-of-offensive-ai-frameworks.html",
+  "SecurityWeek:https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+  "Security Affairs:https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
+  "The Hacker News:https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+  "SecurityWeek:https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/"
 ]
