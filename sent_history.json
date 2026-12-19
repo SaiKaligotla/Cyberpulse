@@ -1,10 +1,4 @@
 [
-  "Cloudflare Security:https://blog.cloudflare.com/pq-your-domain/",
-  "Hackaday Security Hacks:https://hackaday.com/2026/12/11/this-week-in-security-shaky-curves-nemesiis-hashicorp-keys-malicious-slicers/",
-  "The420 Cyber News India:https://the420.in/australia-ai-cyberattack-surge/",
-  "The420 Cyber News India:https://the420.in/india-australia-canada-ai-partnership/",
-  "The420 Cyber News India:https://the420.in/nvidia-china-ai-chip-shipments/",
-  "The420 Cyber News India:https://the420.in/trump-ai-safety-regulation/",
   "The420 Cyber News India:https://the420.in/metlife-data-breach-cyberattack/",
   "The420 Cyber News India:https://the420.in/redsys-payment-card-data-breach/",
   "GBHackers InfoSec:https://gbhackers.com/pendlock-rust-backdoor/",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
   "SecurityWeek:https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
   "Security Affairs:https://securityaffairs.com/205849/laws-and-regulations/google-faces-record-1-billion-penalty-over-gemini-and-childrens-privacy.html",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/"
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
+  "The420 Cyber News India:https://the420.in/new-york-delivery-law-threatens-5000-amazon-jobs-and-40-small-businesses/",
+  "The420 Cyber News India:https://the420.in/muzaffarpur-court-orders-attachment-of-dm-residence-seven-vehicles-over-rs-30-lakh-dues/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/"
 ]
