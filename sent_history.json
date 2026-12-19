@@ -1,10 +1,4 @@
 [
-  "GBHackers InfoSec:https://gbhackers.com/google-chrome-security-update-addresses-236-vulnerabilities/",
-  "GBHackers InfoSec:https://gbhackers.com/gpt-6-cyber-exploits-nginx-http-2-vulnerability/",
-  "The Register Security:https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906",
-  "Security Affairs:https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-  "The420 Cyber News India:https://the420.in/metlife-confirms-customer-data-theft-in-november-cyberattack-number-of-affected-unclear/",
-  "The420 Cyber News India:https://the420.in/nvidia-ceo-jensen-huang-reportedly-disclosed-relationships-with-foreign-women-to-us-lawmakers/",
   "SecurityWeek:https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
   "The Register Security:https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379",
   "The420 Cyber News India:https://the420.in/australia-faces-major-cyberattack-crisis-one-attack-every-six-minutes-woolworths-loses-over-%e2%82%b91000-crore/",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
   "The Register Security:https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927",
   "The Register Security:https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
-  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320"
+  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/14/travelodge-checks-in-with-customers-after-booking-system-breach/5316320",
+  "GBHackers InfoSec:https://gbhackers.com/critical-litellm-proxy-vulnerability/",
+  "The420 Cyber News India:https://the420.in/52-kg-gold-%e2%82%b911-60-crore-cash-and-assets-worth-%e2%82%b9100-crore-13-more-accused-to-be-named-in-saurabh-sharma-case/",
+  "The420 Cyber News India:https://the420.in/former-cooperative-bank-cbs-in-charge-arrested-in-rs-80-56-crore-shivpuri-scam/",
+  "The420 Cyber News India:https://the420.in/rs-6-crore-kcc-loan-fraud-surfaces-at-icici-bank-in-raisen-former-manager-absconding/",
+  "GBHackers InfoSec:https://gbhackers.com/iran-linked-fake-cbs-news-websites/",
+  "GBHackers InfoSec:https://gbhackers.com/new-suomirat-rust-based-backdoor/"
 ]
