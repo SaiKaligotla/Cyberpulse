@@ -1,7 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
-  "Dark Reading:https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-  "SecurityWeek:https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/",
   "Cloudflare Security:https://blog.cloudflare.com/oidc-workers-bindings/",
   "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
   "The Hacker News:https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
@@ -498,5 +495,8 @@
   "The420 Cyber News India:https://the420.in/rajasthan-ai-digital-governance-initiative/",
   "The420 Cyber News India:https://the420.in/artex-chinese-ai-cyberattacks/",
   "The Hacker News:https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-  "The Register Security:https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115"
+  "The Register Security:https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
+  "The420 Cyber News India:https://the420.in/australia-government-retail-cyberattacks/",
+  "The Hacker News:https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem"
 ]
