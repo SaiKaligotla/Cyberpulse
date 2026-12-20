@@ -1,10 +1,4 @@
 [
-  "Cloudflare Security:https://blog.cloudflare.com/oidc-workers-bindings/",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-  "The Hacker News:https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-  "The Hacker News:https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/16/aurascape-zero-bypass-ai-security-platform/",
-  "Security Affairs:https://securityaffairs.com/205732/malware/germany-warns-android-users-of-keenadu-malware-infections-through-device-pop-ups.html",
   "The Hacker News:https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
   "Dark Reading:https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
   "Security Affairs:https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
@@ -498,5 +492,11 @@
   "The Register Security:https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
   "The420 Cyber News India:https://the420.in/australia-government-retail-cyberattacks/",
   "The Hacker News:https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem"
+  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+  "The420 Cyber News India:https://the420.in/revised-us-citizenship-form-n-400-requires-five-years-of-social-media-and-ten-years-of-email-history/",
+  "The420 Cyber News India:https://the420.in/ramola-bachchan-complains-to-rajya-sabha-chairman-against-jaya-over-jalsa-ownership/",
+  "The420 Cyber News India:https://the420.in/cag-flags-rs-4600-crore-accounting-lapses-in-up-metro-financial-records/",
+  "The420 Cyber News India:https://the420.in/17-senior-students-expelled-from-hostels-at-saifai-medical-university-after-ragging-probe/",
+  "The420 Cyber News India:https://the420.in/rbi-cyber-fraud-complaint-resolution/",
+  "The420 Cyber News India:https://the420.in/kanpur-police-book-kda-clerk-and-seven-others-in-34-year-old-plot-fraud-case/"
 ]
