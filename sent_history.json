@@ -1,10 +1,4 @@
 [
-  "SecurityWeek:https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
-  "PortSwigger Web Security Research:https://portswigger.net/research/pwned-as-intended",
-  "The Hacker News:https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
-  "Cloudflare Security:https://blog.cloudflare.com/radar-2026-year-in-review/",
-  "The Hacker News:https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
   "The Hacker News:https://thehackernews.com/2026/12/rebuild-planet.html",
   "The Register Security:https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969",
   "The Register Security:https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/pune-police-probe-1113-transactions-across-57-banks-in-rs-92-54-crore-cyber-heist/",
   "The420 Cyber News India:https://the420.in/hyderabad-acp-arrested-over-woman-constables-suicide-after-digital-evidence-probe/",
   "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
-  "Dark Reading:https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help"
+  "Dark Reading:https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+  "The420 Cyber News India:https://the420.in/ai-assisted-cyberattacks-jump-91-fold-putting-global-banks-and-governments-on-alert/",
+  "The420 Cyber News India:https://the420.in/india-children-ai-social-media-regulations/",
+  "The420 Cyber News India:https://the420.in/rs-40000-bribe-trap-leads-to-rs-6-69-crore-recovery-in-pune/",
+  "The420 Cyber News India:https://the420.in/railway-catering-under-scanner-24-hour-survey-reports-to-track-overcharging-and-service/",
+  "The420 Cyber News India:https://the420.in/indian-it-cybersecurity-ai-revenue/",
+  "The420 Cyber News India:https://the420.in/jirawala-travels-investment-fraud-ahmedabad/"
 ]
