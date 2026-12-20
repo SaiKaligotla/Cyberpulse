@@ -1,10 +1,4 @@
 [
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33618",
-  "GBHackers InfoSec:https://gbhackers.com/cpanel-server-exploitation/",
-  "GBHackers InfoSec:https://gbhackers.com/barracuda-email-security-gateway-vulnerability/",
-  "GBHackers InfoSec:https://gbhackers.com/hackers-exploit-critical-cisco-firewall-vpn-vulnerability/",
-  "The420 Cyber News India:https://the420.in/anthropic-suspends-work-with-mercor-after-november-cyberattack/",
-  "The420 Cyber News India:https://the420.in/googles-gemini-titanium-ai-finds-over-100-zero-day-flaws-in-48-hours/",
   "GBHackers InfoSec:https://gbhackers.com/emperador-ransomware-gang/",
   "GBHackers InfoSec:https://gbhackers.com/google-gemini-discover-100-zero-day-vulnerabilities-in-48-hours/",
   "The Hacker News:https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
@@ -498,5 +492,11 @@
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33624",
   "Cloudflare Security:https://blog.cloudflare.com/terms-and-privacy-policy-update/",
   "The Register Security:https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
-  "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+  "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+  "The420 Cyber News India:https://the420.in/india-work-from-home-job-scams-psychology-financial-fraud/",
+  "The420 Cyber News India:https://the420.in/sabarimala-virtual-queue-booking-fraud-it-firm-owner-arrested/",
+  "The420 Cyber News India:https://the420.in/kerala-police-pensioners-fake-pension-card-social-media-fraud/",
+  "The420 Cyber News India:https://the420.in/cyberattack-hits-australias-home-affairs-department-government-takes-online-portals-offline/",
+  "The420 Cyber News India:https://the420.in/bank-of-maharashtra-cyber-fraud-90-crore-bcci-government-reimbursement/",
+  "The420 Cyber News India:https://the420.in/australia-sunshine-coast-council-vishing-cyber-attack/"
 ]
