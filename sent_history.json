@@ -1,10 +1,4 @@
 [
-  "The Register Security:https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807",
-  "SecurityWeek:https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/",
-  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/planning-for-the-holidays-and-your-next-cybersecurity-event/",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
-  "The Hacker News:https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
   "The Register Security:https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696",
   "The420 Cyber News India:https://the420.in/businessman-facing-rs-397-crore-fraud-suit-linked-to-unauthorized-us-iran-outreach/",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33634",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/vadodara-chinese-linked-cyber-fraud-network/",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33632",
   "Cisco Talos Threat Intel:https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
-  "Security Affairs:https://securityaffairs.com/205992/cyber-crime/bot-farm-used-us-residential-ips-to-run-330000-fake-iphone-giveaway-scams.html"
+  "Security Affairs:https://securityaffairs.com/205992/cyber-crime/bot-farm-used-us-residential-ips-to-run-330000-fake-iphone-giveaway-scams.html",
+  "The420 Cyber News India:https://the420.in/mumbai-npcil-retiree-digital-arrest-fraud/",
+  "The Hacker News:https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+  "The Hacker News:https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+  "Cloudflare Security:https://blog.cloudflare.com/radar-2026-year-in-review/",
+  "The Hacker News:https://thehackernews.com/2026/12/rebuild-planet.html"
 ]
