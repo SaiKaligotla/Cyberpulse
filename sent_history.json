@@ -1,9 +1,4 @@
 [
-  "The420 Cyber News India:https://the420.in/voice-chat-app-cyber-fraud/",
-  "GBHackers InfoSec:https://gbhackers.com/linux-dirty-wrap-vulnerability-cve-2026-145930/",
-  "GBHackers InfoSec:https://gbhackers.com/inception-extortion-gang/",
-  "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/",
   "GBHackers InfoSec:https://gbhackers.com/critical-php-vulnerabilities/",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33618",
   "GBHackers InfoSec:https://gbhackers.com/cpanel-server-exploitation/",
@@ -498,5 +493,10 @@
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
   "The Hacker News:https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
   "The Register Security:https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723",
-  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432"
+  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432",
+  "Security Affairs:https://securityaffairs.com/206045/ai/security-affairs-ai-cybersecurity-newsletter-round-13.html",
+  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33624",
+  "Cloudflare Security:https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366"
 ]
