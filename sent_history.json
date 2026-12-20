@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-  "Dark Reading:https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-  "Security Affairs:https://securityaffairs.com/205755/hacking/ai-powered-attack-reportedly-breached-us-justice-department-exploiting-nemesiis-flaw.html",
-  "The Hacker News:https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33632",
-  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/bridging-pr-and-cyber-research-with-blake-thompson-heuer/",
   "SecurityWeek:https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
   "PortSwigger Web Security Research:https://portswigger.net/research/pwned-as-intended",
   "The Hacker News:https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/cag-flags-rs-4600-crore-accounting-lapses-in-up-metro-financial-records/",
   "The420 Cyber News India:https://the420.in/17-senior-students-expelled-from-hostels-at-saifai-medical-university-after-ragging-probe/",
   "The420 Cyber News India:https://the420.in/rbi-cyber-fraud-complaint-resolution/",
-  "The420 Cyber News India:https://the420.in/kanpur-police-book-kda-clerk-and-seven-others-in-34-year-old-plot-fraud-case/"
+  "The420 Cyber News India:https://the420.in/kanpur-police-book-kda-clerk-and-seven-others-in-34-year-old-plot-fraud-case/",
+  "The420 Cyber News India:https://the420.in/supreme-court-slams-madhya-pradesh-police-over-botched-murder-probe-summons-dgp/",
+  "The420 Cyber News India:https://the420.in/supreme-court-says-duration-and-stability-crucial-for-maintenance-in-live-in-relationships/",
+  "The420 Cyber News India:https://the420.in/pune-police-probe-1113-transactions-across-57-banks-in-rs-92-54-crore-cyber-heist/",
+  "The420 Cyber News India:https://the420.in/hyderabad-acp-arrested-over-woman-constables-suicide-after-digital-evidence-probe/",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+  "Dark Reading:https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help"
 ]
