@@ -1,10 +1,4 @@
 [
-  "GBHackers InfoSec:https://gbhackers.com/ai-hacking-frameworks/",
-  "GBHackers InfoSec:https://gbhackers.com/16-malicious-open-vsx-extensions/",
-  "GBHackers InfoSec:https://gbhackers.com/fake-emails-attacks/",
-  "GBHackers InfoSec:https://gbhackers.com/sandboxes-keep-ai-agents-contained-rein-and-e2b-add-a-check-on-what-they-do-inside/",
-  "The Hacker News:https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-  "SecurityWeek:https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/",
   "The Hacker News:https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
   "Security Affairs:https://securityaffairs.com/205799/security/polands-energy-sector-faces-another-cyberattack-one-year-after-dynowiper.html",
@@ -498,5 +492,11 @@
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/",
-  "The Register Security:https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049"
+  "The Register Security:https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049",
+  "GBHackers InfoSec:https://gbhackers.com/wireshark-5-0-1-released/",
+  "GBHackers InfoSec:https://gbhackers.com/malicious-npm-svg-image/",
+  "GBHackers InfoSec:https://gbhackers.com/anthropic-to-restrict-claudes-ai-research-capabilities/",
+  "GBHackers InfoSec:https://gbhackers.com/eurostar-hacked-via-third-party-supplier/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/",
+  "GBHackers InfoSec:https://gbhackers.com/rolex-confirms-data-breach/"
 ]
