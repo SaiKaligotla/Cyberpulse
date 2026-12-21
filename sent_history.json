@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-  "The Register Security:https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
-  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
-  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
-  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
-  "The Register Security:https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
   "The Register Security:https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
   "Security Affairs:https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
@@ -498,5 +492,11 @@
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
   "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+  "The420 Cyber News India:https://the420.in/google-gemini-titanium-ai-cybersecurity-zero-day-vulnerabilities/",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+  "SecurityWeek:https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
+  "The Hacker News:https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+  "The Hacker News:https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+  "The Hacker News:https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html"
 ]
