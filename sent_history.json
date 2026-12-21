@@ -1,10 +1,4 @@
 [
-  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-  "The420 Cyber News India:https://the420.in/amazon-gets-major-relief-as-court-cancels-rs-4725-crore-kove-patent-damages/",
-  "The Hacker News:https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
-  "The Register Security:https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33640",
-  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/17/omri-hurwitz-media-cybersecurity-pr-clients/",
   "GBHackers InfoSec:https://gbhackers.com/critical-node-js-vulnerability/",
   "The420 Cyber News India:https://the420.in/cert-in-cyber-nidhinetra-bfsi-drill/",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
   "The Hacker News:https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
   "Cisco Talos Threat Intel:https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
-  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
+  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+  "The Hacker News:https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+  "The Hacker News:https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+  "The Register Security:https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
+  "PortSwigger Web Security Research:https://portswigger.net/research/response-header-injection",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+  "The Hacker News:https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
 ]
