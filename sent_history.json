@@ -1,10 +1,4 @@
 [
-  "The Register Security:https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
-  "PortSwigger Web Security Research:https://portswigger.net/research/response-header-injection",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/",
-  "The Hacker News:https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html",
-  "The Hacker News:https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html",
-  "The Register Security:https://www.theregister.com/security/2026/12/14/remember-gumtree-time-to-change-that-password/5316351",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33622",
   "The Hacker News:https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
   "The Hacker News:https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/allahabad-high-court-gst-leasehold-assignment/",
   "The420 Cyber News India:https://the420.in/supreme-court-syska-director-cheque-dishonour/",
   "The420 Cyber News India:https://the420.in/india-deep-tech-funding-record-2026/",
-  "The Hacker News:https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+  "The Hacker News:https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+  "Dark Reading:https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+  "The Hacker News:https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+  "The Register Security:https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
 ]
