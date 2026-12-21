@@ -1,10 +1,4 @@
 [
-  "SecurityWeek:https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-  "The420 Cyber News India:https://the420.in/eu-prosecutors-raid-spains-far-right-vox-headquarters-in-financial-fraud-probe/",
-  "The420 Cyber News India:https://the420.in/supreme-court-bans-construction-in-gangas-100-year-floodplain-orders-satellite-tracking/",
-  "The420 Cyber News India:https://the420.in/sebi-tightens-rules-for-gold-and-silver-vault-managers-mandates-cyberattack-insurance/",
-  "The420 Cyber News India:https://the420.in/us-telecom-giant-att-to-pay-%e2%82%b9531-crore-in-settlement-with-43-states-over-two-major-data-breaches/",
-  "The420 Cyber News India:https://the420.in/hacking-group-whitearmor-claims-581-gb-data-theft-from-ardian-demands-rs-90-crore/",
   "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
   "The420 Cyber News India:https://the420.in/amazon-gets-major-relief-as-court-cancels-rs-4725-crore-kove-patent-damages/",
   "The Hacker News:https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
   "The Register Security:https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
   "The Register Security:https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
-  "The Register Security:https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387"
+  "The Register Security:https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
+  "The Register Security:https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047",
+  "Security Affairs:https://securityaffairs.com/206122/security/apache-patches-max-severity-traffic-server-bugs-that-could-expose-protected-resources.html",
+  "The Hacker News:https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+  "The Hacker News:https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
+  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/"
 ]
