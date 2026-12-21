@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-  "The420 Cyber News India:https://the420.in/meity-online-safety-laws/",
-  "The420 Cyber News India:https://the420.in/attackers-used-wechat-friend-requests-to-trigger-malicious-code/",
-  "GBHackers InfoSec:https://gbhackers.com/ais-overlooked-security-threat-exploitable-software-in-devices-we-depend-on/",
-  "GBHackers InfoSec:https://gbhackers.com/offsec-offers-free-monthly-labs-as-exploit-timelines-shrink-heading-into-2027/",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
   "The420 Cyber News India:https://the420.in/wildlife-crime-control-bureau-seeks-cybersecurity-professionals/",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/whatsapp-sim-binding-cyber-fraud-2/",
   "The420 Cyber News India:https://the420.in/theobroma-carry-bag-consumer-court/",
   "The Hacker News:https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-  "The Hacker News:https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+  "The Hacker News:https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+  "Security Affairs:https://securityaffairs.com/206058/malware/darksword-iphone-exploit-kit-hid-on-lavazzas-websites-volvo-may-be-next.html",
+  "GBHackers InfoSec:https://gbhackers.com/fake-ai-coding-skills/",
+  "GBHackers InfoSec:https://gbhackers.com/fake-ai-installation-pages/",
+  "GBHackers InfoSec:https://gbhackers.com/samba-releases-security-updates-for-15-vulnerabilities/",
+  "GBHackers InfoSec:https://gbhackers.com/microsoft-to-require-mandatory-security-testing/",
+  "The Hacker News:https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
 ]
