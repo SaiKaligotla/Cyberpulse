@@ -1,10 +1,4 @@
 [
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33622",
-  "The Hacker News:https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-  "The Hacker News:https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-  "The Hacker News:https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-  "The Register Security:https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
-  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
   "The Hacker News:https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
   "The Register Security:https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544",
   "The Register Security:https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
@@ -498,5 +492,11 @@
   "The Register Security:https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+  "The420 Cyber News India:https://the420.in/mumbai-it-professional-arrested-for-making-fake-railone-app-with-ai-to-generate-train-tickets/",
+  "The Hacker News:https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
 ]
