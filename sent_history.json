@@ -1,10 +1,4 @@
 [
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
-  "The420 Cyber News India:https://the420.in/wildlife-crime-control-bureau-seeks-cybersecurity-professionals/",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-  "The Register Security:https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
@@ -498,5 +492,11 @@
   "GBHackers InfoSec:https://gbhackers.com/fake-ai-installation-pages/",
   "GBHackers InfoSec:https://gbhackers.com/samba-releases-security-updates-for-15-vulnerabilities/",
   "GBHackers InfoSec:https://gbhackers.com/microsoft-to-require-mandatory-security-testing/",
-  "The Hacker News:https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
+  "The Hacker News:https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+  "The420 Cyber News India:https://the420.in/anthropic-claude-ai-research-restrictions-backlash/",
+  "SecurityWeek:https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
+  "GBHackers InfoSec:https://gbhackers.com/7-zip-zs-vulnerabilities/",
+  "SecurityWeek:https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/",
+  "SecurityWeek:https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
 ]
