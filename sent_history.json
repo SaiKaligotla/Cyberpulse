@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-  "Dark Reading:https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-  "The Register Security:https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387",
-  "The Hacker News:https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-  "The Hacker News:https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
   "The Register Security:https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
   "PortSwigger Web Security Research:https://portswigger.net/research/response-header-injection",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/17/randreaper-uefi-wiper-israeli-firm/",
@@ -498,5 +492,11 @@
   "GBHackers InfoSec:https://gbhackers.com/microsoft-ceo-warns-ai/",
   "SecurityWeek:https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
   "The420 Cyber News India:https://the420.in/calcutta-high-court-advocates-contempt-apology/",
-  "The420 Cyber News India:https://the420.in/supreme-court-worker-termination-reinstatement-compensation/"
+  "The420 Cyber News India:https://the420.in/supreme-court-worker-termination-reinstatement-compensation/",
+  "The420 Cyber News India:https://the420.in/43-tonnes-of-drugs-128-illegal-firearms-and-1149-arrests-major-revelations-from-south-africas-operation-prosper/",
+  "The420 Cyber News India:https://the420.in/bank-of-india-halts-uganda-mobile-banking-dmz-operation-after-attempted-cyberattack/",
+  "The420 Cyber News India:https://the420.in/allahabad-high-court-gst-leasehold-assignment/",
+  "The420 Cyber News India:https://the420.in/supreme-court-syska-director-cheque-dishonour/",
+  "The420 Cyber News India:https://the420.in/india-deep-tech-funding-record-2026/",
+  "The Hacker News:https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
 ]
