@@ -1,10 +1,4 @@
 [
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
   "SecurityWeek:https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/ed-uttarakhand-pwd-fraud-prosecution-complaint/",
   "GBHackers InfoSec:https://gbhackers.com/five-fake-meta-muse-apps/",
   "The420 Cyber News India:https://the420.in/cloudflare-dns-shutdown-smart-home-risks/",
-  "The420 Cyber News India:https://the420.in/jharkhand-sahara-investors-refund-inquiry-commission/"
+  "The420 Cyber News India:https://the420.in/jharkhand-sahara-investors-refund-inquiry-commission/",
+  "GBHackers InfoSec:https://gbhackers.com/malicious-pymilvus-package/",
+  "GBHackers InfoSec:https://gbhackers.com/sorry-ransomware-deployment/",
+  "GBHackers InfoSec:https://gbhackers.com/indian-government-warning-for-apple-device-users/",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
+  "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+  "Dark Reading:https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
 ]
