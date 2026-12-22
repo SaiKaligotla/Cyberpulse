@@ -1,10 +1,4 @@
 [
-  "SecurityWeek:https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
-  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
-  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-  "Security Affairs:https://securityaffairs.com/205905/hacking/christmas-smart-lights-could-have-exposed-14-7-million-govee-users-to-hackers.html",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
   "Security Affairs:https://securityaffairs.com/205878/uncategorized/commercial-spyware-vendor-candiru-used-zero-click-exploit-to-target-wechat-android-users.html",
   "Hackaday Security Hacks:https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
@@ -498,5 +492,11 @@
   "GBHackers InfoSec:https://gbhackers.com/indian-government-warning-for-apple-device-users/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/",
   "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-  "Dark Reading:https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
+  "Dark Reading:https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+  "The420 Cyber News India:https://the420.in/ed-salim-dola-drug-syndicate-prosecution/",
+  "The420 Cyber News India:https://the420.in/rajasthan-fake-health-camps-aadhaar-fraud/",
+  "The420 Cyber News India:https://the420.in/hathras-restaurant-ordered-to-pay-rs-1-lakh-for-overcharging-rs-2-on-water-bottle/",
+  "The420 Cyber News India:https://the420.in/us-accuses-nine-officials-and-executives-of-working-with-china-against-its-interests/",
+  "The420 Cyber News India:https://the420.in/chinese-fintech-firm-fined-2-million-yuan-over-incomplete-ai-chip-announcement/",
+  "The Register Security:https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
 ]
