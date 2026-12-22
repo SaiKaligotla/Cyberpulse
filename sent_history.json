@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-  "GBHackers InfoSec:https://gbhackers.com/critical-vmware-kubernetes-vulnerability/",
-  "GBHackers InfoSec:https://gbhackers.com/ai-powered-banking-attacks/",
-  "GBHackers InfoSec:https://gbhackers.com/candiru-linked-badfriend-zero-click-exploit-targets-wechat/",
-  "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities/",
   "The Hacker News:https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
   "The420 Cyber News India:https://the420.in/telangana-government-tightens-scrutiny-of-food-and-drug-businesses-18838-inspections-3465-enforcement-actions-121-9-tonnes-of-food-seized/",
   "The420 Cyber News India:https://the420.in/canada-expands-immigration-enforcement-against-extortion-networks-nationwide/",
@@ -498,5 +492,11 @@
   "SecurityWeek:https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
   "GBHackers InfoSec:https://gbhackers.com/wordpress-admin-accounts/",
-  "Dark Reading:https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix"
+  "Dark Reading:https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+  "The Hacker News:https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+  "The Hacker News:https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+  "The420 Cyber News India:https://the420.in/one-phone-call-three-bank-accounts-%e2%82%b918-60-crore-gone-agra-cybercriminals-pull-off-a-massive-fraud-against-retired-pensioner/",
+  "The Register Security:https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
+  "SecurityWeek:https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
+  "SecurityWeek:https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/"
 ]
