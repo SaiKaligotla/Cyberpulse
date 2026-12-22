@@ -1,10 +1,4 @@
 [
-  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-  "The Register Security:https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-  "SecurityWeek:https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
-  "The Hacker News:https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-  "Dark Reading:https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-  "The Register Security:https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850",
   "The Hacker News:https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
   "The Hacker News:https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
   "The Register Security:https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780",
@@ -498,5 +492,11 @@
   "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
   "The Hacker News:https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
   "The Hacker News:https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-  "The Hacker News:https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
+  "The Hacker News:https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+  "The Hacker News:https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+  "The Hacker News:https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+  "SecurityWeek:https://www.securityweek.com/game-over-continue/",
+  "PortSwigger Web Security Research:https://portswigger.net/research/xss-golfing-with-ai",
+  "Dark Reading:https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+  "The Register Security:https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858"
 ]
