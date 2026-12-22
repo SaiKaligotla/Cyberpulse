@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-  "SecurityWeek:https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
-  "Security Affairs:https://securityaffairs.com/205849/laws-and-regulations/google-faces-record-1-billion-penalty-over-gemini-and-childrens-privacy.html",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
-  "The420 Cyber News India:https://the420.in/new-york-delivery-law-threatens-5000-amazon-jobs-and-40-small-businesses/",
-  "The420 Cyber News India:https://the420.in/muzaffarpur-court-orders-attachment-of-dm-residence-seven-vehicles-over-rs-30-lakh-dues/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
-  "Hackaday Security Hacks:https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/"
+  "Hackaday Security Hacks:https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/",
+  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+  "Security Affairs:https://securityaffairs.com/206212/data-breach/yazio-data-breach-impacts-26-5-million-users.html",
+  "Security Affairs:https://securityaffairs.com/206197/cyber-crime/shinyhunters-us-unmasks-two-suspects-behind-major-data-theft-campaigns.html",
+  "SecurityWeek:https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+  "SecurityWeek:https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+  "Cloudflare Security:https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
 ]
