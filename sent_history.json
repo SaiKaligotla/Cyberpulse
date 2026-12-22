@@ -1,10 +1,4 @@
 [
-  "The420 Cyber News India:https://the420.in/deloitte-discloses-data-breach-affecting-nearly-four-lakh-us-employees/",
-  "The420 Cyber News India:https://the420.in/german-intelligence-agencies-gain-access-to-biometric-data-and-electronic-devices/",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33628",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10",
-  "The420 Cyber News India:https://the420.in/151808-2/",
-  "The Hacker News:https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
   "The Hacker News:https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
   "SecurityWeek:https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
   "Security Affairs:https://securityaffairs.com/205849/laws-and-regulations/google-faces-record-1-billion-penalty-over-gemini-and-childrens-privacy.html",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/bank-of-maharashtra-cyber-heist-4-5-lakh-debit-tmpos/",
   "Cloudflare Security:https://blog.cloudflare.com/autonomous-waf/",
   "Dark Reading:https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-  "The Hacker News:https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+  "The Hacker News:https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+  "The Hacker News:https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+  "The Hacker News:https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+  "Hackaday Security Hacks:https://hackaday.com/2026/12/18/this-week-in-security-mediatek-wi-fi-dirty-wrap-nemesiis-fallout-ai-hulud/"
 ]
