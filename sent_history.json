@@ -1,10 +1,4 @@
 [
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33642",
-  "The420 Cyber News India:https://the420.in/ai-hacking-tools-boost-cyberattack-speed-against-major-global-institutions/",
-  "The420 Cyber News India:https://the420.in/irdai-to-clarify-data-scope-and-access-rules-in-upcoming-pir-guidelines/",
-  "The420 Cyber News India:https://the420.in/us-senate-passes-three-bills-to-tighten-chip-export-controls-after-nvidia-row/",
-  "The420 Cyber News India:https://the420.in/cyberattack-hits-five-south-african-terminals-leaving-vessels-queued-at-ports/",
-  "The420 Cyber News India:https://the420.in/cyberattacks-on-major-south-korean-firms-jump-nearly-tenfold-in-december/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/",
   "The420 Cyber News India:https://the420.in/south-korea-hrd-data-breach/",
   "The420 Cyber News India:https://the420.in/bihar-engineer-disproportionate-assets-probe-2/",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/ai-drafted-court-filings-raise-concerns-after-ftx-litigation-admission/",
   "The420 Cyber News India:https://the420.in/us-courts-set-for-decisive-2027-rulings-on-ai-copyright-lawsuits/",
   "The420 Cyber News India:https://the420.in/wa-sync-malware-whatsapp-account-theft/",
-  "GBHackers InfoSec:https://gbhackers.com/agentic-ai-attack/"
+  "GBHackers InfoSec:https://gbhackers.com/agentic-ai-attack/",
+  "GBHackers InfoSec:https://gbhackers.com/wa-sync-and-wa-extractor-malware/",
+  "GBHackers InfoSec:https://gbhackers.com/linux-kernel-discloses-548-security-vulnerabilities/",
+  "GBHackers InfoSec:https://gbhackers.com/six-malicious-chrome-extensions/",
+  "The Hacker News:https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+  "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+  "SecurityWeek:https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
 ]
