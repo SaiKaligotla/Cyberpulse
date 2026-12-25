@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33646",
-  "Cloudflare Security:https://blog.cloudflare.com/global-rate-limiting/",
-  "The Hacker News:https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-  "The Hacker News:https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-  "GBHackers InfoSec:https://gbhackers.com/reflectiz-finds-payment-card-skimmer-hidden-in-arrowpos-code-exposing-290-restaurant-ordering-pages/",
   "The Hacker News:https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
   "Security Affairs:https://securityaffairs.com/206106/ics-scada/iot-and-ot-systems-europes-critical-infrastructure-faces-growing-cyber-threats.html",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33644",
@@ -498,5 +492,11 @@
   "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
   "The Register Security:https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089",
   "Krebs on Security:https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
-  "The Hacker News:https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+  "The Hacker News:https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+  "The420 Cyber News India:https://the420.in/lazarus-blindingcan-malware-browser-password-theft/",
+  "The420 Cyber News India:https://the420.in/apple-ios-airdrop-certificate-security-flaw/",
+  "The420 Cyber News India:https://the420.in/bank-of-maharashtra-92-crore-cyber-heist-banking-security/",
+  "The420 Cyber News India:https://the420.in/cbi-bank-baroda-manager-bribery-conviction/",
+  "SecurityWeek:https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+  "The Hacker News:https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
 ]
