@@ -1,10 +1,4 @@
 [
-  "PortSwigger Web Security Research:https://portswigger.net/research/response-header-injection",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
-  "The Hacker News:https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
-  "The Hacker News:https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-  "The Hacker News:https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
   "The Hacker News:https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
   "Dark Reading:https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
   "Dark Reading:https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/india-ai-content-online-safety-rules/",
   "The420 Cyber News India:https://the420.in/india-ai-job-losses-government-data/",
   "The420 Cyber News India:https://the420.in/bank-of-baroda-data-leak-singaw/",
-  "The420 Cyber News India:https://the420.in/iphone-fake-apps-loan-gaming-fraud/"
+  "The420 Cyber News India:https://the420.in/iphone-fake-apps-loan-gaming-fraud/",
+  "The420 Cyber News India:https://the420.in/spacex-faces-federal-lawsuit-over-technicians-death-and-long-hours/",
+  "The420 Cyber News India:https://the420.in/cbi-books-maharashtra-sugar-cooperative-in-rs-17-15-crore-loan-fraud-case/",
+  "The420 Cyber News India:https://the420.in/tripura-gramin-bank-unauthorised-transactions-refund/",
+  "The420 Cyber News India:https://the420.in/delhi-online-investment-fraud-seven-arrested/",
+  "The420 Cyber News India:https://the420.in/cbi-defence-ministry-official-bribery-conviction/",
+  "The Register Security:https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
 ]
