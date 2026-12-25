@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-  "Cisco Talos Threat Intel:https://blog.talosintelligence.com/pour-one-out-for-our-incident-response-friends/",
-  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
-  "The Hacker News:https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-  "The Hacker News:https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-  "The Register Security:https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290",
   "PortSwigger Web Security Research:https://portswigger.net/research/response-header-injection",
   "CISA Advisories (US):https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
   "The Hacker News:https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
@@ -498,5 +492,11 @@
   "GBHackers InfoSec:https://gbhackers.com/apple-airdrop-flaw/",
   "The420 Cyber News India:https://the420.in/raigad-dark-web-credit-card-fraud/",
   "The420 Cyber News India:https://the420.in/india-first-telecom-manufacturing-zone-gwalior/",
-  "GBHackers InfoSec:https://gbhackers.com/hackers-compromise-300-payment-pages/"
+  "GBHackers InfoSec:https://gbhackers.com/hackers-compromise-300-payment-pages/",
+  "The420 Cyber News India:https://the420.in/neel-nanda-ai-cyberattack-accountability/",
+  "The Hacker News:https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+  "The420 Cyber News India:https://the420.in/india-ai-content-online-safety-rules/",
+  "The420 Cyber News India:https://the420.in/india-ai-job-losses-government-data/",
+  "The420 Cyber News India:https://the420.in/bank-of-baroda-data-leak-singaw/",
+  "The420 Cyber News India:https://the420.in/iphone-fake-apps-loan-gaming-fraud/"
 ]
