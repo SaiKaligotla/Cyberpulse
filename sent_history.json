@@ -1,7 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
-  "The Hacker News:https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
   "The Hacker News:https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
@@ -498,5 +495,8 @@
   "The420 Cyber News India:https://the420.in/us-national-escapes-tamil-nadu-custody/",
   "The420 Cyber News India:https://the420.in/india-citizenship-renunciation-mea-five-year-data/",
   "The420 Cyber News India:https://the420.in/itat-stamp-vendor-tax-penalty-ruling/",
-  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+  "Security Affairs:https://securityaffairs.com/206492/cyber-warfare-2/lazarus-rewrites-blindingcan-backdoor-after-intrusion-in-japan.html",
+  "Cloudflare Security:https://blog.cloudflare.com/autonomous-waf/",
+  "Dark Reading:https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages"
 ]
