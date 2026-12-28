@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-  "SecurityWeek:https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-  "The Hacker News:https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-  "The Hacker News:https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-  "The Hacker News:https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-  "SecurityWeek:https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33650",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
   "Security Affairs:https://securityaffairs.com/206287/ai/anthropic-says-its-oss-scanner-helped-fix-more-than-21000-vulnerabilities.html",
@@ -498,5 +492,11 @@
   "GBHackers InfoSec:https://gbhackers.com/enterprise-waf/",
   "GBHackers InfoSec:https://gbhackers.com/firewall-solutions-in-india/",
   "Security Affairs:https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html",
-  "The Hacker News:https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+  "The Hacker News:https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+  "The420 Cyber News India:https://the420.in/new-niti-aayog-scoring-model-targets-quantum-threats-to-it-and-banking-sectors/",
+  "The420 Cyber News India:https://the420.in/tripura-cyber-fraud-sim-box-threat/",
+  "The Hacker News:https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+  "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+  "The Hacker News:https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/"
 ]
