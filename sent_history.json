@@ -1,10 +1,4 @@
 [
-  "The Register Security:https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
-  "The Register Security:https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494",
-  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
-  "The Register Security:https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272",
-  "The Register Security:https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143",
-  "The Register Security:https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33634",
   "The420 Cyber News India:https://the420.in/perfectvips-ceo-pleads-guilty-to-rs-48-98-crore-h-1b-visa-fraud-involving-85-fake-applications-and-covid-relief-loan-scam/",
   "The420 Cyber News India:https://the420.in/former-cmo-two-doctors-booked-for-issuing-fake-age-proof-to-phe-worker/",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
   "The Hacker News:https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
   "Dark Reading:https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
-  "SecurityWeek:https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/"
+  "SecurityWeek:https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+  "GBHackers InfoSec:https://gbhackers.com/valleyrat-malware-campaign/",
+  "SecurityWeek:https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
+  "SecurityWeek:https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+  "Security Affairs:https://securityaffairs.com/206725/security/interpol-operation-haechi-vii-seizes-usd-142-million-identifies-5760-suspects.html",
+  "The Hacker News:https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+  "SecurityWeek:https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/"
 ]
