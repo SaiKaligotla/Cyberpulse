@@ -1,10 +1,4 @@
 [
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33650",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
-  "Security Affairs:https://securityaffairs.com/206287/ai/anthropic-says-its-oss-scanner-helped-fix-more-than-21000-vulnerabilities.html",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/",
-  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
   "Dark Reading:https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
   "The Register Security:https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
   "The Register Security:https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
@@ -498,5 +492,11 @@
   "The Hacker News:https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
   "CISA Advisories (US):https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
   "The Hacker News:https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-  "Help Net Security:https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/"
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
+  "GBHackers InfoSec:https://gbhackers.com/coreservices-android-rat/",
+  "The420 Cyber News India:https://the420.in/thieves-dug-a-tunnel-into-bank-vault-for-five-months-without-detection-bank-of-baroda-ordered-to-pay-%e2%82%b970-lakh-to-14-customers/",
+  "The420 Cyber News India:https://the420.in/government-cracks-down-on-digital-loan-apps-8936-complaints-filed-674-fake-apps-blocked-licences-of-eight-nbfcs-revoked/",
+  "Security Affairs:https://securityaffairs.com/206713/cyber-crime/cyberattacks-put-banks-on-alert-as-ai-accelerates-threats-against-financial-institutions.html",
+  "GBHackers InfoSec:https://gbhackers.com/rust-based-malware/",
+  "The Hacker News:https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
 ]
