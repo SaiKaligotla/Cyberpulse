@@ -1,10 +1,4 @@
 [
-  "GBHackers InfoSec:https://gbhackers.com/six-malicious-chrome-extensions/",
-  "The Hacker News:https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
-  "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
-  "SecurityWeek:https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-  "Security Affairs:https://securityaffairs.com/206312/security/u-s-cisa-adds-quantum-catdv-server-and-six-apart-movable-type-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
-  "GBHackers InfoSec:https://gbhackers.com/sony-warns-playstation-users-ps5-account-hijacking-reports/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
   "GBHackers InfoSec:https://gbhackers.com/casio-warns-1-35-million-customer-records-exposed/",
@@ -498,5 +492,11 @@
   "Help Net Security:https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/",
   "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
   "The Hacker News:https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-  "The Hacker News:https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html"
+  "The Hacker News:https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+  "The Hacker News:https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+  "Help Net Security:https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/",
+  "The Hacker News:https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+  "The Hacker News:https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33650",
+  "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
 ]
