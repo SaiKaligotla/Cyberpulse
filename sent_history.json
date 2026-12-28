@@ -1,10 +1,4 @@
 [
-  "Dark Reading:https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-  "The Register Security:https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639",
-  "The Register Security:https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266",
-  "The Register Security:https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
-  "The Register Security:https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
-  "The Register Security:https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
   "The Register Security:https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534",
   "The Register Security:https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/government-cracks-down-on-digital-loan-apps-8936-complaints-filed-674-fake-apps-blocked-licences-of-eight-nbfcs-revoked/",
   "Security Affairs:https://securityaffairs.com/206713/cyber-crime/cyberattacks-put-banks-on-alert-as-ai-accelerates-threats-against-financial-institutions.html",
   "GBHackers InfoSec:https://gbhackers.com/rust-based-malware/",
-  "The Hacker News:https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
+  "The Hacker News:https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+  "Dark Reading:https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+  "The Hacker News:https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+  "The Hacker News:https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+  "The Hacker News:https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+  "Dark Reading:https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+  "SecurityWeek:https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/"
 ]
