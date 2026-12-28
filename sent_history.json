@@ -1,10 +1,4 @@
 [
-  "Dark Reading:https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
-  "Dark Reading:https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
-  "The Hacker News:https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-  "Security Affairs:https://securityaffairs.com/206270/security/attackers-exploit-critical-trellix-hx-vulnerabilities-before-patches.html",
-  "Dark Reading:https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
-  "The Hacker News:https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
   "The Hacker News:https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
   "SecurityWeek:https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
   "The Hacker News:https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
@@ -498,5 +492,11 @@
   "GBHackers InfoSec:https://gbhackers.com/waf-for-small-business/",
   "The420 Cyber News India:https://the420.in/trump-claims-us-strikes-destroyed-cuban-military-facility-and-naval-shipyard/",
   "The420 Cyber News India:https://the420.in/telangana-medak-hospital-newborn-baby-selling-racket/",
-  "The420 Cyber News India:https://the420.in/tata-sons-chief-chandrasekaran-faces-legal-test-over-directorship-and-third-term/"
+  "The420 Cyber News India:https://the420.in/tata-sons-chief-chandrasekaran-faces-legal-test-over-directorship-and-third-term/",
+  "GBHackers InfoSec:https://gbhackers.com/waf-for-healthcare/",
+  "GBHackers InfoSec:https://gbhackers.com/waf-for-startups/",
+  "GBHackers InfoSec:https://gbhackers.com/enterprise-waf/",
+  "GBHackers InfoSec:https://gbhackers.com/firewall-solutions-in-india/",
+  "Security Affairs:https://securityaffairs.com/206695/hacking/eztv-hacked-hundreds-of-tv-downloads-swapped-for-windows-malware.html",
+  "The Hacker News:https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
 ]
