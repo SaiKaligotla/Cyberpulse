@@ -1,10 +1,4 @@
 [
-  "GBHackers InfoSec:https://gbhackers.com/rsyslog-openssl-flaw/",
-  "GBHackers InfoSec:https://gbhackers.com/apple-airdrop-flaw/",
-  "The420 Cyber News India:https://the420.in/raigad-dark-web-credit-card-fraud/",
-  "The420 Cyber News India:https://the420.in/india-first-telecom-manufacturing-zone-gwalior/",
-  "GBHackers InfoSec:https://gbhackers.com/hackers-compromise-300-payment-pages/",
-  "The420 Cyber News India:https://the420.in/neel-nanda-ai-cyberattack-accountability/",
   "The Hacker News:https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
   "The420 Cyber News India:https://the420.in/india-ai-content-online-safety-rules/",
   "The420 Cyber News India:https://the420.in/india-ai-job-losses-government-data/",
@@ -498,5 +492,11 @@
   "SecurityWeek:https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33660",
   "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33658",
-  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting"
+  "Dark Reading:https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+  "The420 Cyber News India:https://the420.in/google-gemini-4-models-hit-by-cyberattack-hydrogen-and-carbon-code-stolen-in-christmas-breach/",
+  "The Hacker News:https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+  "The Hacker News:https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+  "The420 Cyber News India:https://the420.in/moscow-court-convicts-timur-ivanov-in-rs-159-crore-bribery-case/",
+  "The420 Cyber News India:https://the420.in/cbi-files-chargesheets-against-13-in-rs-36000-crore-gainbitcoin-fraud-case/",
+  "The Hacker News:https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html"
 ]
