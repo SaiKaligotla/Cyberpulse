@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-  "GBHackers InfoSec:https://gbhackers.com/kfc-japan-data-breach/",
-  "The Hacker News:https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33646",
-  "The Hacker News:https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-  "The Hacker News:https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
   "Microsoft Security Blog:https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
   "Security Affairs:https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html",
   "Dark Reading:https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
@@ -498,5 +492,11 @@
   "GBHackers InfoSec:https://gbhackers.com/critical-tp-link-omada-controller-flaw/",
   "The420 Cyber News India:https://the420.in/colombian-senate-alleged-data-leak/",
   "The420 Cyber News India:https://the420.in/indian-banks-cyberattacks-security-risks-2026/",
-  "The420 Cyber News India:https://the420.in/ai-powered-cyber-threats-govt-reveals-419-crore-financial-sector-cyber-losses-parliament/"
+  "The420 Cyber News India:https://the420.in/ai-powered-cyber-threats-govt-reveals-419-crore-financial-sector-cyber-losses-parliament/",
+  "GBHackers InfoSec:https://gbhackers.com/hackers-exploit-multiple-papercut-zero-day-vulnerabilities/",
+  "The Hacker News:https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+  "SecurityWeek:https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+  "The Hacker News:https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+  "SecurityWeek:https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+  "Security Affairs:https://securityaffairs.com/206862/cyber-crime/leaked-cx-shuts-down-after-massive-data-breach-exposed-325000-accounts.html"
 ]
