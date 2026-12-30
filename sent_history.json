@@ -1,10 +1,4 @@
 [
-  "The Hacker News:https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-  "Dark Reading:https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-  "SANS Internet Storm Center:https://isc.sans.edu/diary/rss/33644",
-  "Cloudflare Security:https://blog.cloudflare.com/global-rate-limiting/",
-  "The Hacker News:https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-  "Security Affairs:https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html",
   "The420 Cyber News India:https://the420.in/irdai-fines-seven-insurers-rs-13-89-crore-in-2026-bars-four-from-opening-branches/",
   "The420 Cyber News India:https://the420.in/two-arrested-in-%e2%82%b95900-crore-ponzi-scam-for-using-new-investors-money-to-pay-returns-to-existing-investors/",
   "The420 Cyber News India:https://the420.in/anthropic-oss-scanner-flags-85077-open-source-flaws-21337-fixed/",
@@ -498,5 +492,11 @@
   "The420 Cyber News India:https://the420.in/cbi-raids-naini-central-warehouse-four-held-over-rs-50000-bribe/",
   "The420 Cyber News India:https://the420.in/mathura-police-bust-%e2%82%b9100-crore-fake-cigarette-racket-13-global-brands-counterfeited/",
   "The420 Cyber News India:https://the420.in/following-ed-arrest-and-court-relief-ias-anil-pawar-gets-new-posting/",
-  "GBHackers InfoSec:https://gbhackers.com/malicious-browser-extensions-3/"
+  "GBHackers InfoSec:https://gbhackers.com/malicious-browser-extensions-3/",
+  "GBHackers InfoSec:https://gbhackers.com/bunkerbuster-linux-kernel-flaw/",
+  "Security Affairs:https://securityaffairs.com/206902/hacking/two-students-hack-starlink-dishes-without-physical-access.html",
+  "GBHackers InfoSec:https://gbhackers.com/indian-banks-to-test-defenses-against-cyberattacks/",
+  "The Hacker News:https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+  "GBHackers InfoSec:https://gbhackers.com/microsoft-warns-ios-27-connectivity-assist/",
+  "GBHackers InfoSec:https://gbhackers.com/jio-payments-bank-suffers-cyberattack/"
 ]
